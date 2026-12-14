@@ -32,8 +32,8 @@ export default function Page() {
             <dd>Java · Spring Boot · JPA · FastAPI · RAG</dd>
             <dt className="label">Education</dt>
             <dd>
-              <span lang="ja">公州大学校 コンピュータ工学部 · <span className="nw">2027.03 卒業見込み</span></span>
-              <span lang="ko">공주대학교 컴퓨터공학부 · <span className="nw">2027.03 졸업 예정</span></span>
+              <span lang="ja">公州大学校 コンピュータ工学部 · <span className="nw">2028.03 卒業見込み</span></span>
+              <span lang="ko">공주대학교 컴퓨터공학부 · <span className="nw">2028.03 졸업 예정</span></span>
             </dd>
             <dt className="label">Language</dt>
             <dd>
@@ -552,8 +552,8 @@ export default function Page() {
                   <p className="item-name"><span lang="ja">公州大学校 コンピュータ工学部</span><span lang="ko">공주대학교 컴퓨터공학부</span></p>
                 </div>
                 <p className="item-sub">
-                  <span lang="ja">2020.03 – 2027.03 卒業見込み · GPA 3.9 / 4.5</span>
-                  <span lang="ko">2020.03 – 2027.03 졸업 예정 · 학점 3.9 / 4.5</span>
+                  <span lang="ja">2020.03 – 2028.03 卒業見込み · GPA 3.9 / 4.5</span>
+                  <span lang="ko">2020.03 – 2028.03 졸업 예정 · 학점 3.9 / 4.5</span>
                 </p>
               </li>
               <li>
