@@ -2,12 +2,10 @@
 
 import { useEffect, useState } from "react";
 
-/* 몇 줄짜리 섹션(Education · Certifications · Connect)은 스크롤로 금방
-   보이므로 내비에서 뺐다. */
+/* 논문 · 수상은 소개 옆 단에, 학력 · 자격은 기술 옆 단에 있으므로
+   각각 About · Skills 항목이 함께 가리킨다. */
 export const SECTIONS = [
   ["about", "About"],
-  ["awards", "Awards"],
-  ["papers", "Papers"],
   ["experience", "Experience"],
   ["projects", "Projects"],
   ["activity", "Activity"],
