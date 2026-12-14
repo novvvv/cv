@@ -44,19 +44,11 @@ export default function Page() {
             <dd className="links">
               <a href="mailto:dohana1205@gmail.com">dohana1205@gmail.com</a>
               <a href="https://github.com/novvvv" {...EXTERNAL}>GitHub</a>
-              <a href="https://doildev.com/" {...EXTERNAL}>Blog</a>
-              <a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a>
+              <a href="https://novlog.tistory.com/" {...EXTERNAL}>Blog</a>
             </dd>
           </dl>
 
           <div className="metrics">
-            <a className="metric" href="#experience">
-              <b>43%</b>
-              <span className="cap">
-                <span lang="ja">API 応答時間を短縮<br />Ymatics インターン</span>
-                <span lang="ko">API 응답 시간 단축<br />Ymatics 인턴</span>
-              </span>
-            </a>
             <a className="metric" href="#papers">
               <b>1st</b>
               <span className="cap">
@@ -543,7 +535,7 @@ export default function Page() {
             <dt className="label">Backend</dt><dd><mark>Spring Boot</mark> · <mark>JPA</mark> · FastAPI</dd>
             <dt className="label">Frontend</dt><dd>React · Next.js</dd>
             <dt className="label">Mobile</dt><dd>Flutter</dd>
-            <dt className="label">Database</dt><dd><mark>MySQL</mark> · PostgreSQL · Redis · MongoDB · Chroma</dd>
+            <dt className="label">Database</dt><dd><mark>MySQL</mark> · PostgreSQL · MongoDB · Chroma</dd>
             <dt className="label">Infra</dt><dd>Docker · Nginx (blue-green) · AWS EC2 · Lightsail · S3 · CloudWatch · GitHub Actions</dd>
             <dt className="label">AI</dt><dd><mark>RAG</mark> · LangChain · RAGAS · Ollama</dd>
           </dl>
@@ -610,8 +602,7 @@ export default function Page() {
           <ul>
             <li><a href="mailto:dohana1205@gmail.com">dohana1205@gmail.com</a></li>
             <li><a href="https://github.com/novvvv" {...EXTERNAL}>GitHub</a></li>
-            <li><a href="https://doildev.com/" {...EXTERNAL}>doildev.com</a></li>
-            <li><a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a></li>
+            <li><a href="https://novlog.tistory.com/" {...EXTERNAL}>Blog</a></li>
           </ul>
         </footer>
       </main>
