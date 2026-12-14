@@ -1,147 +1,139 @@
-import Logo from "@/components/Logo";
-import Masthead from "@/components/Masthead";
 import SideNav from "@/components/SideNav";
+import TopBar from "@/components/TopBar";
 
 const EXTERNAL = { target: "_blank", rel: "noopener" } as const;
 
 /* 본문. 한/일 텍스트는 lang 속성이 붙은 요소로 나란히 두고,
-   CSS (:root[data-lang]) 가 한쪽을 숨긴다. */
+   CSS (:root[data-lang]) 가 한쪽을 숨긴다.
+   순서: 요약 → 자기소개 → 경력 → 프로젝트 → 논문 → 수상 → 활동 → 기술 · 학력 · 자격 */
 export default function Page() {
   return (
     <>
       <SideNav />
-      <main className="page">
-        <Masthead />
+      <main className="page" id="top">
+        <TopBar />
 
-        <p className="intro">
-          <span lang="ja">
-            チームから信頼される<br />
-            仲間を目指し、<br />
-            責任感をコードで証明する<br />
-            エンジニア、<b><ruby>崔<rt>チョイ</rt></ruby> <ruby>渡<rt>ド</rt>馹<rt>イル</rt></ruby></b>です。
-          </span>
-          <span lang="ko">
-            팀으로부터 신뢰받는<br />
-            동료를 목표로,<br />
-            책임감을 코드로 증명하는<br />
-            엔지니어 <b>최도일</b>입니다.
-          </span>
-        </p>
+        {/* ── 첫 화면 요약 ── */}
+        <header className="hero">
+          <p className="label kicker">Backend Engineer</p>
+          <h1 className="title">Choi Doil</h1>
+          <p className="title-sub">
+            <span lang="ja"><ruby>崔<rt>チョイ</rt></ruby> <ruby>渡<rt>ド</rt>馹<rt>イル</rt></ruby></span>
+            <span lang="ko">최도일</span>
+          </p>
 
-        {/* 소개 | 논문 | 수상 — 본문보다 넓게 세 단 */}
-        <div className="about wide">
-          <div className="about-left">
-            <h3><span lang="ja">失敗の前で学んだ、リーダーと仲間の役割</span><span lang="ko">실패 앞에서 배운 리더와 동료의 역할</span></h3>
-            <p lang="ja">
-              約 90 名規模のセキュリティサークル「Nimda Security」の部長と、複数のプロジェクトのリーダーを務める中で定めたリーダーシップの基準は「責任感」です。部長時代、サークルのウェブサイトのデータが消失した事故は、その基準を言葉ではなく行動で証明しなければならない瞬間でした。この経験から、<mark>開発者が扱うデータはユーザーの信頼そのもの</mark>であり、それを守ることは機能の実装よりも先に来るべきだと学びました。以来、予期しない障害に直面したときは原因を隠したり後回しにしたりせず透明に共有し、問題から目をそらさず最後まで責任を持つことをモットーにしています。
-            </p>
-            <p lang="ko">
-              약 90명 규모의 보안 동아리 &apos;Nimda Security&apos; 회장과 여러 프로젝트의 팀장을 맡으며 세운 리더십의 기준은 &apos;책임감&apos;입니다. 회장 시절 동아리 웹사이트의 데이터가 소실된 사고는 그 기준을 말이 아니라 행동으로 증명해야 했던 순간이었습니다. 이 경험으로 <mark>개발자가 다루는 데이터는 곧 사용자의 신뢰</mark>이며, 그것을 지키는 일이 기능 구현보다 먼저라는 것을 배웠습니다. 이후로 예기치 못한 장애를 만나면 원인을 숨기거나 미루지 않고 투명하게 공유하며, 문제를 직면하고 끝까지 책임지는 것을 모토로 삼고 있습니다.
-            </p>
+          <p className="lead">
+            <span lang="ja">チームから信頼される仲間を目指し、責任感をコードで証明するバックエンドエンジニアです。</span>
+            <span lang="ko">팀으로부터 신뢰받는 동료를 목표로, 책임감을 코드로 증명하는 백엔드 엔지니어입니다.</span>
+          </p>
 
-            <h3><span lang="ja">AI 時代、記録で鍛えた基礎力</span><span lang="ko">AI 시대, 기록으로 다져온 기본기</span></h3>
-            <p lang="ja">
-              コードを素早く手に入れられる時代だからこそ、そのコードが自分たちのシステムに合っているかを判断し、ボトルネックを見つけて解決する力は、開発者の基礎力から生まれると考えています。その力を養うため、技術ブログ <a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a> に学習の過程とトラブルシューティングを継続的に記録してきました。答えをそのまま持ってくるのではなく、なぜそう動くのかを自分の言葉で整理し直した 380 本余りの記事と累計 41 万 PV は、その過程の成果です。<mark>小手先の技ではなく原理をつかむ基礎力</mark>を土台に、実務でも仲間が安心して任せられるシステムに責任を持ちます。
-            </p>
-            <p lang="ko">
-              코드를 빠르게 얻을 수 있는 시대일수록, 그 코드가 우리 시스템에 맞는지 판단하고 병목을 찾아 해결하는 힘은 개발자의 기본기에서 나온다고 생각합니다. 이 힘을 기르기 위해 기술 블로그 <a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a>에 학습 과정과 트러블슈팅을 꾸준히 기록해 왔습니다. 답을 그대로 가져오는 데서 멈추지 않고 왜 이렇게 동작하는지 제 언어로 다시 정리한 380여 편의 글과 누적 41만 조회수는 그 과정의 결과물입니다. <mark>요령보다 원리를 붙드는 기본기</mark>를 바탕으로, 실무에서도 동료들이 믿고 맡길 수 있는 시스템을 책임지겠습니다.
-            </p>
+          <dl className="facts">
+            <dt className="label">Stack</dt>
+            <dd>Java · Spring Boot · JPA · FastAPI · RAG</dd>
+            <dt className="label">Education</dt>
+            <dd>
+              <span lang="ja">公州大学校 コンピュータ工学部 · <span className="nw">2027.03 卒業見込み</span></span>
+              <span lang="ko">공주대학교 컴퓨터공학부 · <span className="nw">2027.03 졸업 예정</span></span>
+            </dd>
+            <dt className="label">Language</dt>
+            <dd>
+              <span lang="ja">韓国語（母語）· 日本語（JLPT N1）</span>
+              <span lang="ko">한국어 (모국어) · 일본어 (JLPT N1)</span>
+            </dd>
+            <dt className="label">Contact</dt>
+            <dd className="links">
+              <a href="mailto:dohana1205@gmail.com">dohana1205@gmail.com</a>
+              <a href="https://github.com/novvvv" {...EXTERNAL}>GitHub</a>
+              <a href="https://doildev.com/" {...EXTERNAL}>Blog</a>
+              <a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a>
+            </dd>
+          </dl>
+
+          <div className="metrics">
+            <a className="metric" href="#experience">
+              <b>43%</b>
+              <span className="cap">
+                <span lang="ja">API 応答時間を短縮<br />Ymatics インターン</span>
+                <span lang="ko">API 응답 시간 단축<br />Ymatics 인턴</span>
+              </span>
+            </a>
+            <a className="metric" href="#papers">
+              <b>1st</b>
+              <span className="cap">
+                <span lang="ja">KCC 2026 論文<br />第一著者</span>
+                <span lang="ko">KCC 2026 논문<br />제1저자</span>
+              </span>
+            </a>
+            <a className="metric" href="#awards">
+              <b>6</b>
+              <span className="cap">
+                <span lang="ja">ハッカソン・<br />コンテスト受賞</span>
+                <span lang="ko">해커톤·공모전<br />수상</span>
+              </span>
+            </a>
+            <a className="metric" href="#activity">
+              <b><span lang="ja">41万</span><span lang="ko">41만</span></b>
+              <span className="cap">
+                <span lang="ja">技術ブログ累計 PV<br />380 本以上の記事</span>
+                <span lang="ko">기술 블로그 누적 PV<br />380편 이상의 글</span>
+              </span>
+            </a>
           </div>
-
-          <section id="papers" className="list papers">
-            <h2 className="col-title">Papers</h2>
-            <ol>
-              <li>
-                <span className="k">KCC 2026</span>
-                <span className="t">
-                  <span lang="ja">HTML 構造を考慮した階層的チャンキングとハイブリッド検索による韓国語技術ブログ RAG の性能最適化</span>
-                  <span lang="ko">HTML 구조를 고려한 계층적 청킹과 하이브리드 검색을 통한 한국어 기술 블로그 RAG 성능 최적화</span>
-                </span>
-                <a className="doc" href="/docs/kcc-2026.pdf" {...EXTERNAL}>PDF</a>
-              </li>
-              <li>
-                <span className="k">DCS 2026</span>
-                <span className="t">
-                  <span lang="ja">AtCoder ベース企業アルゴリズムコンテストの問題特性変化分析</span>
-                  <span lang="ko">AtCoder 기반 기업 알고리즘 대회 문항 특성 변화 분석</span>
-                </span>
-                <a className="doc" href="https://drive.google.com/file/d/1kXiYSuYPrx-WHe7Ol9qLz_b2JzUQAA1T/view" {...EXTERNAL}>PDF</a>
-              </li>
-              <li>
-                <span className="k">KIPS 2024</span>
-                <span className="t">
-                  <span lang="ja">AI を基盤とした聴覚支援アプリケーションの開発と適用に関する研究</span>
-                  <span lang="ko">인공지능 기반 청각 보조 애플리케이션 개발 및 적용 연구</span>
-                </span>
-                <a className="doc" href="https://drive.google.com/file/d/1bvJHUd0QQY8eHsqgjDXobr71cdnTMqUX/view" {...EXTERNAL}>PDF</a>
-              </li>
-            </ol>
-          </section>
-
-          <section id="awards" className="list">
-            <h2 className="col-title">Awards</h2>
-            <ol>
-              <li>
-                <span className="k">2026</span>
-                <span className="t"><span lang="ja">公州大学校 SW 融合キャップストーンデザインコンテスト</span><span lang="ko">공주대학교 SW융합 캡스톤디자인 경진대회</span></span>
-                <em lang="ja">優秀賞</em>
-                <em lang="ko">우수상</em>
-              </li>
-              <li>
-                <span className="k">2026</span>
-                <span className="t">DigiMan Hackathon 2026</span>
-                <em lang="ja">優秀賞（2 位）</em>
-                <em lang="ko">우수상 (2위)</em>
-              </li>
-              <li>
-                <span className="k">2026</span>
-                <span className="t">BUSAN DIVE 2026</span>
-                <em lang="ja">データ活用アプリ開発ハッカソン · 企業賞（Jim Carry）3 位</em>
-                <em lang="ko">부산시 데이터 활용 해커톤 · 짐캐리 기업상 3위</em>
-              </li>
-              <li>
-                <span className="k">2026</span>
-                <span className="t"><span lang="ja">忠南 IT KotH ハッキングハッカソン</span><span lang="ko">충남 IT KotH 해킹 해커톤</span></span>
-                <em lang="ja">優秀賞</em>
-                <em lang="ko">우수상</em>
-              </li>
-              <li>
-                <span className="k">2024</span>
-                <span className="t">Probono ICT Mentoring</span>
-                <em lang="ja">ソーシャル部門 アプリ開発コンテスト · 入選</em>
-                <em lang="ko">사회적 약자 부문 앱 개발 공모전 · 입선</em>
-                <a className="doc" href="https://drive.google.com/file/d/1GhzAXxu4eC_ubEH597vgmuPmWr_GZekF/view" {...EXTERNAL}><span lang="ja">賞状</span><span lang="ko">상장</span></a>
-              </li>
-              <li>
-                <span className="k">2020</span>
-                <span className="t">K-Cyber Security Challenge</span>
-                <em lang="ja">AI 基盤 悪性コード探知 · 忠清圏予選 1 位</em>
-                <em lang="ko">AI 기반 악성코드 탐지 · 충청권 지역 예선 1위</em>
-                <a className="doc" href="https://drive.google.com/file/d/1yPq6ryp7eAoaVPyu5102u1wwmCiC6jOw/view" {...EXTERNAL}><span lang="ja">賞状</span><span lang="ko">상장</span></a>
-              </li>
-            </ol>
-          </section>
-        </div>
+        </header>
 
 
-        <section id="experience" className="block">
+        {/* ── 자기소개 ── */}
+        <section id="about" className="sec about">
+          <h2 className="sec-title">About</h2>
+
+          <h3><span lang="ja">失敗の前で学んだ、リーダーと仲間の役割</span><span lang="ko">실패 앞에서 배운 리더와 동료의 역할</span></h3>
+          <p lang="ja">
+            約 90 名規模のセキュリティサークル「Nimda Security」の部長と、複数のプロジェクトのリーダーを務める中で定めたリーダーシップの基準は「責任感」です。部長時代、サークルのウェブサイトのデータが消失した事故は、その基準を言葉ではなく行動で証明しなければならない瞬間でした。この経験から、<mark>開発者が扱うデータはユーザーの信頼そのもの</mark>であり、それを守ることは機能の実装よりも先に来るべきだと学びました。以来、予期しない障害に直面したときは原因を隠したり後回しにしたりせず透明に共有し、問題から目をそらさず最後まで責任を持つことをモットーにしています。
+          </p>
+          <p lang="ko">
+            약 90명 규모의 보안 동아리 &apos;Nimda Security&apos; 회장과 여러 프로젝트의 팀장을 맡으며 세운 리더십의 기준은 &apos;책임감&apos;입니다. 회장 시절 동아리 웹사이트의 데이터가 소실된 사고는 그 기준을 말이 아니라 행동으로 증명해야 했던 순간이었습니다. 이 경험으로 <mark>개발자가 다루는 데이터는 곧 사용자의 신뢰</mark>이며, 그것을 지키는 일이 기능 구현보다 먼저라는 것을 배웠습니다. 이후로 예기치 못한 장애를 만나면 원인을 숨기거나 미루지 않고 투명하게 공유하며, 문제를 직면하고 끝까지 책임지는 것을 모토로 삼고 있습니다.
+          </p>
+
+          <h3><span lang="ja">AI 時代、記録で鍛えた基礎力</span><span lang="ko">AI 시대, 기록으로 다져온 기본기</span></h3>
+          <p lang="ja">
+            コードを素早く手に入れられる時代だからこそ、そのコードが自分たちのシステムに合っているかを判断し、ボトルネックを見つけて解決する力は、開発者の基礎力から生まれると考えています。その力を養うため、技術ブログ <a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a> に学習の過程とトラブルシューティングを継続的に記録してきました。答えをそのまま持ってくるのではなく、なぜそう動くのかを自分の言葉で整理し直した 380 本余りの記事と累計 41 万 PV は、その過程の成果です。<mark>小手先の技ではなく原理をつかむ基礎力</mark>を土台に、実務でも仲間が安心して任せられるシステムに責任を持ちます。
+          </p>
+          <p lang="ko">
+            코드를 빠르게 얻을 수 있는 시대일수록, 그 코드가 우리 시스템에 맞는지 판단하고 병목을 찾아 해결하는 힘은 개발자의 기본기에서 나온다고 생각합니다. 이 힘을 기르기 위해 기술 블로그 <a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a>에 학습 과정과 트러블슈팅을 꾸준히 기록해 왔습니다. 답을 그대로 가져오는 데서 멈추지 않고 왜 이렇게 동작하는지 제 언어로 다시 정리한 380여 편의 글과 누적 41만 조회수는 그 과정의 결과물입니다. <mark>요령보다 원리를 붙드는 기본기</mark>를 바탕으로, 실무에서도 동료들이 믿고 맡길 수 있는 시스템을 책임지겠습니다.
+          </p>
+        </section>
+
+
+        {/* ── 경력 ── */}
+        <section id="experience" className="sec">
           <h2 className="sec-title">Experience</h2>
 
           <article className="entry">
-            <header className="entry-head">
+            <div className="head">
               <h3 className="entry-name">Ymatics</h3>
-              <p className="entry-sub">
-                <span lang="ja">法令 RAG チャットボット · Python / FastAPI</span>
-                <span lang="ko">법령 RAG 챗봇 · Python / FastAPI</span>
-              </p>
-              <p className="entry-tags">Backend Engineer Intern</p>
-              <p className="entry-when">2026.07 – 2026.08</p>
-            </header>
+              <span className="when">2026.07 – 2026.08</span>
+            </div>
+            <p className="role">
+              <span lang="ja">バックエンドインターン · Python / FastAPI · 法令 RAG チャットボット</span>
+              <span lang="ko">백엔드 인턴 · Python / FastAPI · 법령 RAG 챗봇</span>
+            </p>
             <p className="desc">
               <span lang="ja">法令知識を検索するチャットボットサービスのエンジニアインターンとして、既存システムのボトルネックと不具合を見つけてコードを修正し、サービスの安定化に貢献しました。あわせて NL2SQL 論文を分析し、非開発者向けの RAG セミナーを行いました。</span>
               <span lang="ko">법령 지식 조회 챗봇 서비스의 엔지니어 인턴으로서, 기존 시스템의 병목과 결함을 찾아 코드를 수정하고 서비스 안정화에 기여했습니다. 더불어 NL2SQL 논문을 분석하고, 비개발자를 위한 RAG 세미나를 진행했습니다.</span>
             </p>
             <ul className="notes notes-2">
+              <li lang="ja">
+                <b>不要な LLM 呼び出しの除去で API 応答 <mark>43% 短縮（12.9 秒 → 7.4 秒）</mark></b>
+                <ul>
+                  <li>応答を区間ごとに計測し、最終結果に使われないのに毎回実行されていたボトルネックを特定して除去</li>
+                </ul>
+              </li>
+              <li lang="ko">
+                <b>불필요한 LLM 호출 제거로 API 응답 속도 <mark>43% 단축 (12.9초 → 7.4초)</mark></b>
+                <ul>
+                  <li>응답 구간별 성능 계측을 통해, 최종 결과에 사용되지 않음에도 매번 실행되던 병목 구간을 식별하고 제거</li>
+                </ul>
+              </li>
               <li lang="ja">
                 <b>チャットボット回答の自動評価パイプライン構築</b>
                 <ul>
@@ -152,18 +144,6 @@ export default function Page() {
                 <b>챗봇 답변 자동 평가 파이프라인 구축</b>
                 <ul>
                   <li>KAIST 법령 데이터(KCL)를 정답 기준으로 삼고 RAGAS 프레임워크를 적용하여, 정성적 판단에 의존하던 법령 조회 품질을 정량적 수치로 측정하는 평가 환경 마련</li>
-                </ul>
-              </li>
-              <li lang="ja">
-                <b>不要な LLM 呼び出しの除去で API 応答 43% 短縮（12.9 秒 → 7.4 秒）</b>
-                <ul>
-                  <li>応答を区間ごとに計測し、最終結果に使われないのに毎回実行されていたボトルネックを特定して除去</li>
-                </ul>
-              </li>
-              <li lang="ko">
-                <b>불필요한 LLM 호출 제거로 API 응답 속도 43% 단축 (12.9초 → 7.4초)</b>
-                <ul>
-                  <li>응답 구간별 성능 계측을 통해, 최종 결과에 사용되지 않음에도 매번 실행되던 병목 구간을 식별하고 제거</li>
                 </ul>
               </li>
               <li lang="ja">
@@ -197,51 +177,68 @@ export default function Page() {
         </section>
 
 
-        <section id="projects" className="block">
+        {/* ── 프로젝트 ── */}
+        <section id="projects" className="sec">
           <h2 className="sec-title">Projects</h2>
 
           <article className="entry">
-            <header className="entry-head">
+            <div className="head">
               <h3 className="entry-name"><a href="https://nimda.kr" {...EXTERNAL}>NIMDA Community Platform</a></h3>
-              <p className="entry-sub">
-                <span lang="ja">セキュリティサークルのコミュニティ · BE 3 · FE 2</span>
-                <span lang="ko">보안 동아리 커뮤니티 · BE 3 · FE 2</span>
-              </p>
-              <p className="entry-tags">Team Leader · Backend Engineer</p>
-              <p className="entry-when"><span lang="ja">チーム</span><span lang="ko">팀 프로젝트</span><span className="sep">·</span>2025.09 – 2026.03</p>
-              <p className="entry-links">
-                <a href="https://github.com/Nimda-Security/Nimda" {...EXTERNAL}>GitHub</a>
-                <a href="https://nimda.kr" {...EXTERNAL}><span lang="ja">nimda.kr · 稼働中</span><span lang="ko">nimda.kr · 운영 중</span></a>
-              </p>
-            </header>
+              <span className="when">2025.09 – 2026.03</span>
+            </div>
+            <p className="role">
+              <span lang="ja">セキュリティサークルのコミュニティ · BE 3 · FE 2</span>
+              <span lang="ko">보안 동아리 커뮤니티 · BE 3 · FE 2</span>
+            </p>
+            <p className="tags">
+              <span className="tag">Team Leader</span>
+              <span className="tag">Backend Engineer</span>
+              <span className="tag tag-muted"><span lang="ja">チーム</span><span lang="ko">팀 프로젝트</span></span>
+            </p>
+            <p className="result">
+              <mark>
+                <span lang="ja">nimda.kr で実運用中 · 定期バックアップとロギングで障害の追跡・復旧体制を構築</span>
+                <span lang="ko">nimda.kr에서 실제 운영 중 · 정기 백업과 로깅으로 장애 추적·복구 체계 구축</span>
+              </mark>
+            </p>
             <p className="desc">
               <span lang="ja">外部ホスティングで運用していた旧サークルサイトが、決済トラブルとバックアップ不在によりデータを失ったことを受け、同じ失敗を繰り返さないために、バックエンドの部員をメンタリングしながらコミュニティプラットフォームを一から企画し直して再構築しました。学生でも維持できる費用を基準に AWS Lightsail へインフラを移し、定期バックアップとロギングパイプラインを備えて、障害時にすぐ原因を追跡し復旧できるようにしています。掲示板・部員管理・大会運営を一つにまとめ、現在も実運用中で、セキュリティ強化とコミュニティ機能の拡張に向けたリファクタリングを進めています。</span>
               <span lang="ko">외부 호스팅으로 운영하던 기존 동아리 사이트가 결제 문제와 백업 부재로 데이터를 잃은 뒤, 같은 실수를 반복하지 않기 위해 백엔드 부원들을 멘토링하며 커뮤니티 플랫폼을 처음부터 다시 기획해 재구축했습니다. 학생 수준에서 유지 가능한 비용을 기준으로 AWS Lightsail로 인프라를 옮기고, 정기 백업과 로깅 파이프라인을 두어 장애 시 원인 추적과 복구가 바로 가능하게 했습니다. 게시판·부원 관리·대회 운영을 한곳에 모아 지금도 실제로 운영 중이며, 보안 강화와 커뮤니티 기능 확장을 위한 리팩터링을 이어가고 있습니다.</span>
             </p>
             <dl className="stack">
-              <dt>Backend</dt><dd>Java · Spring Boot · JPA · MySQL · Redis</dd>
-              <dt>Frontend</dt><dd>React · Next.js</dd>
-              <dt>Infra</dt><dd>Docker · Nginx · AWS Lightsail · RDS</dd>
+              <dt className="label">Backend</dt><dd>Java · Spring Boot · JPA · MySQL · Redis</dd>
+              <dt className="label">Frontend</dt><dd>React · Next.js</dd>
+              <dt className="label">Infra</dt><dd>Docker · Nginx · AWS Lightsail · RDS</dd>
             </dl>
+            <p className="links">
+              <a href="https://github.com/Nimda-Security/Nimda" {...EXTERNAL}>GitHub</a>
+              <a href="https://nimda.kr" {...EXTERNAL}>nimda.kr</a>
+            </p>
             <figure className="shot shot-crop">
               <img src="assets/nimda.png" alt="NIMDA 메인 화면" width="1020" height="951" loading="lazy" />
             </figure>
           </article>
 
           <article className="entry">
-            <header className="entry-head">
+            <div className="head">
               <h3 className="entry-name"><a href="https://github.com/novvvv/RagBlog" {...EXTERNAL}>RagBlog RAG Pipeline</a></h3>
-              <p className="entry-sub">
-                <span lang="ja">技術ブログ RAG パイプライン · 産学連携課題</span>
-                <span lang="ko">기술 블로그 RAG 파이프라인 · 산학과제</span>
-              </p>
-              <p className="entry-tags">1st Author · Backend Engineer</p>
-              <p className="entry-when"><span lang="ja">個人</span><span lang="ko">개인 프로젝트</span><span className="sep">·</span>2025.07 – 2025.12</p>
-              <p className="entry-links">
-                <a href="https://github.com/novvvv/RagBlog" {...EXTERNAL}>GitHub</a>
-                <a href="#papers"><span lang="ja">KCC 2026 論文</span><span lang="ko">KCC 2026 논문</span></a>
-              </p>
-            </header>
+              <span className="when">2025.07 – 2025.12</span>
+            </div>
+            <p className="role">
+              <span lang="ja">技術ブログ RAG パイプライン · 産学連携課題</span>
+              <span lang="ko">기술 블로그 RAG 파이프라인 · 산학과제</span>
+            </p>
+            <p className="tags">
+              <span className="tag">1st Author</span>
+              <span className="tag">Backend Engineer</span>
+              <span className="tag tag-muted"><span lang="ja">個人</span><span lang="ko">개인 프로젝트</span></span>
+            </p>
+            <p className="result">
+              <mark>
+                <span lang="ja">Faithfulness 0.75 → 0.85 · 1.2B 小型モデルで GPT-4o と同等の品質 · KCC 2026 論文</span>
+                <span lang="ko">Faithfulness 0.75 → 0.85 · 1.2B 소형 모델로 GPT-4o와 대등한 품질 · KCC 2026 논문</span>
+              </mark>
+            </p>
             <p className="desc">
               <span lang="ja">運営している技術ブログの記事の中から読者が欲しい情報にすぐたどり着けるよう、ブログの内容を根拠に答える AI チャットボットの導入を企画しました。ところが既存の単純なテキスト分割をそのまま使うと、技術文書の核であるコードブロックや表の構造が途切れ、文脈が崩れてしまいました。これを解決するため、ウェブ文書の構造を保ったまま検索・回答する RAG パイプラインを自ら設計し、375 件の記事で評価しました。その結果、回答が根拠に忠実な度合い（Faithfulness）が <strong>0.75 から 0.85</strong> に上がり、<strong>1.2B の小型モデル</strong>でも GPT-4o と同等の品質を確認して、KCC 2026 の論文につながりました。</span>
               <span lang="ko">운영 중인 기술 블로그의 글 속에서 독자가 원하는 정보를 바로 찾을 수 있도록, 블로그 내용을 근거로 답하는 AI 챗봇 도입을 기획했습니다. 그런데 기존 단순 텍스트 분할을 그대로 쓰면 기술 문서의 핵심인 코드 블록과 표의 구조가 끊겨 문맥이 무너졌습니다. 이를 해결하기 위해 웹 문서의 구조를 보존한 채 검색하고 답하는 RAG 파이프라인을 직접 설계하고, 375개 포스트로 평가했습니다. 그 결과 답변의 근거 충실도(Faithfulness)가 <strong>0.75에서 0.85</strong>로 올랐고, <strong>1.2B 소형 모델</strong>로도 GPT-4o와 대등한 품질을 확인해 KCC 2026 논문으로 이어졌습니다.</span>
@@ -255,28 +252,38 @@ export default function Page() {
               <li lang="ko">임베딩 3종·LLM 3종을 RAGAS로 비교해 mxbai-embed-large-v1 + EXAONE-4.0-1.2B 구성 채택</li>
             </ul>
             <dl className="stack">
-              <dt>RAG</dt><dd>Python · LangChain · Chroma · BM25 · mxbai-embed-large / mxbai-rerank · EXAONE-4.0</dd>
-              <dt>Eval</dt><dd>RAGAS</dd>
-              <dt>Web</dt><dd>Next.js · FastAPI · MongoDB</dd>
+              <dt className="label">RAG</dt><dd>Python · LangChain · Chroma · BM25 · mxbai-embed-large / mxbai-rerank · EXAONE-4.0</dd>
+              <dt className="label">Eval</dt><dd>RAGAS</dd>
+              <dt className="label">Web</dt><dd>Next.js · FastAPI · MongoDB</dd>
             </dl>
+            <p className="links">
+              <a href="https://github.com/novvvv/RagBlog" {...EXTERNAL}>GitHub</a>
+              <a href="#papers"><span lang="ja">KCC 2026 論文 →</span><span lang="ko">KCC 2026 논문 →</span></a>
+            </p>
             <figure className="shot shot-crop">
               <img src="assets/ragblog.png" alt="RagBlog — 글과 RAG 챗봇 화면" width="1128" height="902" loading="lazy" />
             </figure>
           </article>
 
           <article className="entry">
-            <header className="entry-head">
+            <div className="head">
               <h3 className="entry-name"><a href="https://github.com/novvvv/nyaki" {...EXTERNAL}>nyaki Vocabulary App</a></h3>
-              <p className="entry-sub">
-                <span lang="ja">Web と iOS で同期するクロスプラットフォーム単語帳</span>
-                <span lang="ko">웹과 iOS가 동기화되는 크로스플랫폼 단어장</span>
-              </p>
-              <p className="entry-tags">Full Stack</p>
-              <p className="entry-when"><span lang="ja">個人</span><span lang="ko">개인 프로젝트</span><span className="sep">·</span>2026.07 – <span lang="ja">開発中</span><span lang="ko">개발 진행 중</span></p>
-              <p className="entry-links">
-                <a href="https://github.com/novvvv/nyaki" {...EXTERNAL}>GitHub</a>
-              </p>
-            </header>
+              <span className="when">2026.07 – <span lang="ja">開発中</span><span lang="ko">진행 중</span></span>
+            </div>
+            <p className="role">
+              <span lang="ja">Web と iOS で同期するクロスプラットフォーム単語帳</span>
+              <span lang="ko">웹과 iOS가 동기화되는 크로스플랫폼 단어장</span>
+            </p>
+            <p className="tags">
+              <span className="tag">Full Stack</span>
+              <span className="tag tag-muted"><span lang="ja">個人</span><span lang="ko">개인 프로젝트</span></span>
+            </p>
+            <p className="result">
+              <mark>
+                <span lang="ja">Web と iOS の単語帳をリアルタイム同期 · オフライン優先で変更分だけを送信</span>
+                <span lang="ko">웹과 iOS 단어장 실시간 동기화 · 오프라인 우선, 변경분만 전송</span>
+              </mark>
+            </p>
             <p className="desc">
               <span lang="ja">外国語の勉強が好きで、これまで数多くの単語アプリを使ってきました。机では Web、外ではスマホと場面が分かれるのに、同じ単語帳が Web とアプリの間でつながらないのがいつも不満でした。そこで Web と iOS で同じ単語帳をリアルタイムに同期し、街で見かけた単語を OCR でその場に保存できる自分専用の単語帳を作ることにしました。地下鉄のように通信が不安定な場所でも学習が途切れないよう、モバイルはオフライン優先で設計し、接続が戻れば変更分だけを送ります。単語登録から復習まで、自分が毎日使うことを前提に作っている進行中のプロジェクトです。</span>
               <span lang="ko">외국어 공부를 좋아해서 여러 단어 앱을 써 봤습니다. 책상에서는 웹, 밖에서는 폰으로 쓰는데 같은 단어장이 웹과 앱 사이에서 이어지지 않는 점이 늘 아쉬웠습니다. 그래서 웹과 iOS에서 같은 단어장을 실시간으로 동기화하고, 길에서 마주친 단어를 OCR로 그 자리에서 저장할 수 있는 제 전용 단어장을 만들기로 했습니다. 지하철처럼 통신이 불안정한 곳에서도 학습이 끊기지 않도록 모바일은 오프라인 우선으로 설계했고, 연결이 돌아오면 변경분만 보냅니다. 단어 등록부터 복습까지 제가 매일 쓰는 것을 전제로 만들고 있는 진행 중인 프로젝트입니다.</span>
@@ -294,16 +301,19 @@ export default function Page() {
               <li lang="ko">Firebase 토큰 인증으로 사용자별 데이터 격리</li>
             </ul>
             <dl className="stack">
-              <dt>Mobile</dt><dd>Flutter · Dart · Drift (SQLite)</dd>
-              <dt>Web</dt><dd>Next.js · TypeScript</dd>
-              <dt>Backend</dt><dd>FastAPI · PostgreSQL · Firebase Auth</dd>
-              <dt>Infra</dt><dd>Docker · AWS Lightsail · GitHub Actions</dd>
+              <dt className="label">Mobile</dt><dd>Flutter · Dart · Drift (SQLite)</dd>
+              <dt className="label">Web</dt><dd>Next.js · TypeScript</dd>
+              <dt className="label">Backend</dt><dd>FastAPI · PostgreSQL · Firebase Auth</dd>
+              <dt className="label">Infra</dt><dd>Docker · AWS Lightsail · GitHub Actions</dd>
             </dl>
-            <p className="shot-label">Web</p>
+            <p className="links">
+              <a href="https://github.com/novvvv/nyaki" {...EXTERNAL}>GitHub</a>
+            </p>
+            <p className="label shot-label">Web</p>
             <figure className="shot">
               <img src="assets/nyaki.png" alt="nyaki 웹 테스트 화면" width="1253" height="747" loading="lazy" />
             </figure>
-            <p className="shot-label">iOS · Flutter</p>
+            <p className="label shot-label">iOS · Flutter</p>
             <div className="shots-mobile">
               <figure className="shot"><img src="assets/nyaki-app-1.png" alt="nyaki 앱 홈" width="640" height="1243" loading="lazy" /></figure>
               <figure className="shot"><img src="assets/nyaki-app-2.png" alt="nyaki 앱 퀘스트" width="640" height="1243" loading="lazy" /></figure>
@@ -314,154 +324,297 @@ export default function Page() {
         </section>
 
 
-        <section id="activity" className="block">
-          <h2 className="sec-title">Activity</h2>
-
-          <div className="columns">
-            <div className="item">
-              <h3 className="item-name">SoftBank Hackathon 2026 <span lang="ja">予選</span><span lang="ko">예선</span></h3>
-              <p className="item-meta">
-                2026.10<span className="sep">·</span><span lang="ja">チームリーダー · ロギング・モニタリングモジュール開発</span><span lang="ko">팀장 · 로깅·모니터링 모듈 제작</span>
+        {/* ── 논문 ── */}
+        <section id="papers" className="sec">
+          <h2 className="sec-title">Papers</h2>
+          <ol className="items">
+            <li>
+              <div className="head">
+                <p className="item-name">
+                  <span lang="ja">HTML 構造を考慮した階層的チャンキングとハイブリッド検索による韓国語技術ブログ RAG の性能最適化</span>
+                  <span lang="ko">HTML 구조를 고려한 계층적 청킹과 하이브리드 검색을 통한 한국어 기술 블로그 RAG 성능 최적화</span>
+                </p>
+                <span className="when">KCC 2026</span>
+              </div>
+              <p className="links">
+                <span className="tag">1st Author</span>
+                <a href="#projects"><span lang="ja">RagBlog プロジェクト →</span><span lang="ko">RagBlog 프로젝트 →</span></a>
+                <a href="/docs/kcc-2026.pdf" {...EXTERNAL}>PDF</a>
               </p>
-              <p className="item-links">
+            </li>
+            <li>
+              <div className="head">
+                <p className="item-name">
+                  <span lang="ja">AtCoder ベース企業アルゴリズムコンテストの問題特性変化分析</span>
+                  <span lang="ko">AtCoder 기반 기업 알고리즘 대회 문항 특성 변화 분석</span>
+                </p>
+                <span className="when">DCS 2026</span>
+              </div>
+              <p className="links">
+                <a href="https://drive.google.com/file/d/1kXiYSuYPrx-WHe7Ol9qLz_b2JzUQAA1T/view" {...EXTERNAL}>PDF</a>
+              </p>
+            </li>
+            <li>
+              <div className="head">
+                <p className="item-name">
+                  <span lang="ja">AI を基盤とした聴覚支援アプリケーションの開発と適用に関する研究</span>
+                  <span lang="ko">인공지능 기반 청각 보조 애플리케이션 개발 및 적용 연구</span>
+                </p>
+                <span className="when">KIPS 2024</span>
+              </div>
+              <p className="links">
+                <a href="https://drive.google.com/file/d/1bvJHUd0QQY8eHsqgjDXobr71cdnTMqUX/view" {...EXTERNAL}>PDF</a>
+              </p>
+            </li>
+          </ol>
+        </section>
+
+
+        {/* ── 수상 ── */}
+        <section id="awards" className="sec">
+          <h2 className="sec-title">Awards</h2>
+          <ol className="items">
+            <li>
+              <div className="head">
+                <p className="item-name"><span lang="ja">公州大学校 SW 融合キャップストーンデザインコンテスト</span><span lang="ko">공주대학교 SW융합 캡스톤디자인 경진대회</span></p>
+                <span className="when">2026</span>
+              </div>
+              <p className="item-sub"><span className="prize"><span lang="ja">優秀賞</span><span lang="ko">우수상</span></span></p>
+            </li>
+            <li>
+              <div className="head">
+                <p className="item-name">DigiMan Hackathon 2026</p>
+                <span className="when">2026</span>
+              </div>
+              <p className="item-sub"><span className="prize"><span lang="ja">優秀賞（2 位）</span><span lang="ko">우수상 (2위)</span></span></p>
+            </li>
+            <li>
+              <div className="head">
+                <p className="item-name">BUSAN DIVE 2026</p>
+                <span className="when">2026</span>
+              </div>
+              <p className="item-sub">
+                <span className="prize"><span lang="ja">企業賞 3 位（Jim Carry）</span><span lang="ko">짐캐리 기업상 3위</span></span>
+                <span className="sep">·</span>
+                <span lang="ja">データ活用アプリ開発ハッカソン</span><span lang="ko">부산시 데이터 활용 해커톤</span>
+              </p>
+            </li>
+            <li>
+              <div className="head">
+                <p className="item-name"><span lang="ja">忠南 IT KotH ハッキングハッカソン</span><span lang="ko">충남 IT KotH 해킹 해커톤</span></p>
+                <span className="when">2026</span>
+              </div>
+              <p className="item-sub"><span className="prize"><span lang="ja">優秀賞</span><span lang="ko">우수상</span></span></p>
+            </li>
+            <li>
+              <div className="head">
+                <p className="item-name">Probono ICT Mentoring</p>
+                <span className="when">2024</span>
+              </div>
+              <p className="item-sub">
+                <span className="prize"><span lang="ja">入選</span><span lang="ko">입선</span></span>
+                <span className="sep">·</span>
+                <span lang="ja">ソーシャル部門 アプリ開発コンテスト</span><span lang="ko">사회적 약자 부문 앱 개발 공모전</span>
+              </p>
+              <p className="links">
+                <a href="https://drive.google.com/file/d/1GhzAXxu4eC_ubEH597vgmuPmWr_GZekF/view" {...EXTERNAL}><span lang="ja">賞状</span><span lang="ko">상장</span></a>
+              </p>
+            </li>
+            <li>
+              <div className="head">
+                <p className="item-name">K-Cyber Security Challenge</p>
+                <span className="when">2020</span>
+              </div>
+              <p className="item-sub">
+                <span className="prize"><span lang="ja">忠清圏予選 1 位</span><span lang="ko">충청권 지역 예선 1위</span></span>
+                <span className="sep">·</span>
+                <span lang="ja">AI 基盤 悪性コード探知</span><span lang="ko">AI 기반 악성코드 탐지</span>
+              </p>
+              <p className="links">
+                <a href="https://drive.google.com/file/d/1yPq6ryp7eAoaVPyu5102u1wwmCiC6jOw/view" {...EXTERNAL}><span lang="ja">賞状</span><span lang="ko">상장</span></a>
+              </p>
+            </li>
+          </ol>
+        </section>
+
+
+        {/* ── 활동 ── */}
+        <section id="activity" className="sec">
+          <h2 className="sec-title">Activity</h2>
+          <ol className="items">
+            <li>
+              <div className="head">
+                <h3 className="item-name">SoftBank Hackathon 2026 <span lang="ja">予選</span><span lang="ko">예선</span></h3>
+                <span className="when">2026.10</span>
+              </div>
+              <p className="item-sub">
+                <span lang="ja">チームリーダー · ロギング・モニタリングモジュール開発</span>
+                <span lang="ko">팀장 · 로깅·모니터링 모듈 제작</span>
+              </p>
+              <p className="links">
                 <a href="https://github.com/SoftBank-team-lily" {...EXTERNAL}>GitHub</a>
                 <a href="/docs/softbank-hackathon-2026.pdf" {...EXTERNAL}><span lang="ja">修了証</span><span lang="ko">수료증</span></a>
               </p>
-            </div>
+            </li>
 
-            <div className="item">
-              <h3 className="item-name"><span lang="ja">非開発者向け RAG 社内セミナー</span><span lang="ko">비개발자 대상 RAG 사내 세미나</span></h3>
-              <p className="item-meta">
-                2026.07<span className="sep">·</span><span lang="ja">Ymatics · 企画・営業職向け</span><span lang="ko">Ymatics · 기획·영업 직군 대상</span>
+            <li>
+              <div className="head">
+                <h3 className="item-name"><span lang="ja">非開発者向け RAG 社内セミナー</span><span lang="ko">비개발자 대상 RAG 사내 세미나</span></h3>
+                <span className="when">2026.07</span>
+              </div>
+              <p className="item-sub">
+                <span lang="ja">Ymatics · 企画・営業職向け</span>
+                <span lang="ko">Ymatics · 기획·영업 직군 대상</span>
               </p>
               <p className="item-desc">
                 <span lang="ja">インターンシップ中に企画・営業職を対象に、社内チャットボットの RAG の仕組みを説明するセミナーを主導しました。技術用語の代わりに実際のサービス画面を使い、検索と生成がつながる流れを直感的に説明しました。</span>
                 <span lang="ko">인턴십 중 기획·영업 직군을 대상으로 사내 챗봇의 RAG 동작 원리를 설명하는 세미나를 주도했습니다. 기술 용어 대신 실제 서비스 화면을 활용해 검색과 생성의 연결 과정을 직관적으로 설명했습니다.</span>
               </p>
-            </div>
+            </li>
 
-            <div className="item">
-              <h3 className="item-name"><span lang="ja">Spring Boot バックエンドメンタリング</span><span lang="ko">Spring Boot 백엔드 멘토링</span></h3>
-              <p className="item-meta">
-                2025.12 – 2026.03<span className="sep">·</span><span lang="ja">Nimda Security 部員向け</span><span lang="ko">Nimda Security 부원 대상</span>
+            <li>
+              <div className="head">
+                <h3 className="item-name"><span lang="ja">Spring Boot バックエンドメンタリング</span><span lang="ko">Spring Boot 백엔드 멘토링</span></h3>
+                <span className="when">2025.12 – 2026.03</span>
+              </div>
+              <p className="item-sub">
+                <span lang="ja">Nimda Security 部員向け</span>
+                <span lang="ko">Nimda Security 부원 대상</span>
               </p>
               <p className="item-desc">
                 <span lang="ja">バックエンド開発を始める部員を対象に、Spring Boot と JPA による REST API サーバー構築のメンタリングを行いました。理論にとどまらず NIMDA コミュニティプラットフォームを一緒に完成させる過程で、例外処理やコードレビューの経験を共有しました。<a href="#projects">→ NIMDA</a></span>
                 <span lang="ko">백엔드 개발에 입문하는 부원들을 대상으로 Spring Boot와 JPA 기반 REST API 서버 구축 멘토링을 진행했습니다. 이론에 그치지 않고 NIMDA 커뮤니티 플랫폼을 함께 완성하는 과정에서 예외 처리와 코드 리뷰 경험을 나눴습니다. <a href="#projects">→ NIMDA</a></span>
               </p>
-            </div>
+            </li>
 
-            <div className="item">
-              <h3 className="item-name"><span lang="ja">情報セキュリティサークル Nimda Security 部長</span><span lang="ko">정보보안 동아리 Nimda Security 회장</span></h3>
-              <p className="item-meta">
-                2024.12 – 2025.12<span className="sep">·</span><span lang="ja">公州大学校 · 約 90 名規模</span><span lang="ko">공주대학교 · 약 90명 규모</span>
+            <li>
+              <div className="head">
+                <h3 className="item-name"><span lang="ja">情報セキュリティサークル Nimda Security 部長</span><span lang="ko">정보보안 동아리 Nimda Security 회장</span></h3>
+                <span className="when">2024.12 – 2025.12</span>
+              </div>
+              <p className="item-sub">
+                <span lang="ja">公州大学校 · 約 90 名規模</span>
+                <span lang="ko">공주대학교 · 약 90명 규모</span>
               </p>
               <p className="item-desc">
                 <span lang="ja">サークル初の定期大会 NimdaCon の開催とオンラインジャッジの導入で、アルゴリズム学習の基盤を整えました。運営中に経験したデータ消失事故をきっかけに、コミュニティプラットフォーム NIMDA を一から設計し直して開発しました（部員向け C++ / Java アルゴリズムメンタリングも並行）。<a href="#projects">→ NIMDA</a></span>
                 <span lang="ko">최초의 정기 대회(NimdaCon) 개최와 온라인 저지를 도입해 알고리즘 학습 기반을 다졌습니다. 운영 중 겪은 데이터 소실 사고를 계기로 커뮤니티 플랫폼 NIMDA를 밑바닥부터 다시 설계하고 개발했습니다(부원 대상 C++ / Java 알고리즘 멘토링 병행). <a href="#projects">→ NIMDA</a></span>
               </p>
-            </div>
+            </li>
 
-            <div className="item">
-              <h3 className="item-name"><a href="https://doildev.com/" {...EXTERNAL}>doildev</a></h3>
-              <p className="item-meta">
-                2026 – Now<span className="sep">·</span><span lang="ja">技術ブログ · RAG チャットボット</span><span lang="ko">기술 블로그 · RAG 챗봇</span>
+            <li>
+              <div className="head">
+                <h3 className="item-name"><a href="https://doildev.com/" {...EXTERNAL}>doildev</a></h3>
+                <span className="when">2026 – Now</span>
+              </div>
+              <p className="item-sub">
+                <span lang="ja">技術ブログ · RAG チャットボット</span>
+                <span lang="ko">기술 블로그 · RAG 챗봇</span>
               </p>
               <p className="item-desc">
                 <span lang="ja">nov.Zip とは別に新しく開いた技術ブログです。CS の概念からトラブルシューティング、プロジェクトの経験までを自分の言葉で整理し直し、記事を根拠に答える RAG チャットボットやセキュリティフィルターなど、新しい試みを自ら実装して一緒に運用しています。</span>
                 <span lang="ko">nov.Zip과는 별개로 새로 연 기술 블로그입니다. CS 개념부터 트러블슈팅, 프로젝트 경험을 제 언어로 다시 정리하고, 글을 근거로 답하는 RAG 챗봇과 보안 필터 등 새로운 시도를 직접 구현해 함께 운영하고 있습니다.</span>
               </p>
-            </div>
+            </li>
 
-            <div className="item">
-              <h3 className="item-name"><a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a></h3>
-              <p className="item-meta">
-                2021 – Now<span className="sep">·</span><span lang="ja">技術ブログ · 382 本 · 累計 41 万 PV</span><span lang="ko">기술 블로그 · 382편 · 누적 41만 PV</span>
+            <li>
+              <div className="head">
+                <h3 className="item-name"><a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a></h3>
+                <span className="when">2021 – Now</span>
+              </div>
+              <p className="item-sub">
+                <span lang="ja">技術ブログ · 382 本 · 累計 41 万 PV</span>
+                <span lang="ko">기술 블로그 · 382편 · 누적 41만 PV</span>
               </p>
               <p className="item-desc">
                 <span lang="ja">Spring、AWS などバックエンド技術の動作原理と学習の過程を継続的に記録してきました。この記録をデータセットとして、ブログの内容を根拠に答える RAG チャットボット（RagBlog）を自作し、KCC 2026 の論文発表へと発展させました。<a href="#projects">→ RagBlog</a></span>
                 <span lang="ko">Spring, AWS 등 백엔드 기술의 동작 원리와 학습 과정을 꾸준히 기록해 왔습니다. 이 기록들을 데이터셋으로 활용해 블로그 내용을 근거로 답하는 RAG 챗봇(RagBlog)을 자체 개발했으며, 이를 KCC 2026 논문 발표로 발전시켰습니다. <a href="#projects">→ RagBlog</a></span>
               </p>
-            </div>
-          </div>
+            </li>
+          </ol>
         </section>
 
 
-        {/* 기술 | 학력 | 자격 — 소개 지면과 같은 넓은 세 단 */}
-        <div id="skills" className="about profile wide">
-          <section className="skills">
-            <h2 className="col-title">Skills</h2>
-            <dl>
-              <div><dt>Language</dt><dd><mark>Java</mark> · Python · TypeScript · Dart</dd></div>
-              <div><dt>Backend</dt><dd><mark>Spring Boot</mark> · <mark>JPA</mark> · FastAPI</dd></div>
-              <div><dt>Frontend</dt><dd>React · Next.js</dd></div>
-              <div><dt>Mobile</dt><dd>Flutter</dd></div>
-              <div><dt>Database</dt><dd><mark>MySQL</mark> · PostgreSQL · Redis · MongoDB · Chroma</dd></div>
-              <div><dt>Infra</dt><dd>Docker · Nginx (blue-green) · AWS EC2 · Lightsail · S3 · CloudWatch · GitHub Actions</dd></div>
-              <div><dt>AI</dt><dd><mark>RAG</mark> · LangChain · RAGAS · Ollama</dd></div>
-            </dl>
-          </section>
+        {/* ── 기술 ── */}
+        <section id="skills" className="sec">
+          <h2 className="sec-title">Skills</h2>
+          <dl className="skills">
+            <dt className="label">Language</dt><dd><mark>Java</mark> · Python · TypeScript · Dart</dd>
+            <dt className="label">Backend</dt><dd><mark>Spring Boot</mark> · <mark>JPA</mark> · FastAPI</dd>
+            <dt className="label">Frontend</dt><dd>React · Next.js</dd>
+            <dt className="label">Mobile</dt><dd>Flutter</dd>
+            <dt className="label">Database</dt><dd><mark>MySQL</mark> · PostgreSQL · Redis · MongoDB · Chroma</dd>
+            <dt className="label">Infra</dt><dd>Docker · Nginx (blue-green) · AWS EC2 · Lightsail · S3 · CloudWatch · GitHub Actions</dd>
+            <dt className="label">AI</dt><dd><mark>RAG</mark> · LangChain · RAGAS · Ollama</dd>
+          </dl>
+        </section>
 
-          <section id="education" className="list">
-            <h2 className="col-title">Education</h2>
-            <ol>
+
+        {/* ── 학력 · 자격 나란히 ── */}
+        <div className="pair">
+          <section id="education" className="sec">
+            <h2 className="sec-title">Education</h2>
+            <ol className="items">
               <li>
-                <span className="k">2020</span>
-                <span className="t"><span lang="ja">公州大学校 コンピュータ工学部</span><span lang="ko">공주대학교 컴퓨터공학부</span></span>
-                <em lang="ja">GPA 3.9 / 4.5 · 2027.03 卒業見込み</em>
-                <em lang="ko">학점 3.9 / 4.5 · 2027.03 졸업 예정</em>
+                <div className="head">
+                  <p className="item-name"><span lang="ja">公州大学校 コンピュータ工学部</span><span lang="ko">공주대학교 컴퓨터공학부</span></p>
+                </div>
+                <p className="item-sub">
+                  <span lang="ja">2020.03 – 2027.03 卒業見込み · GPA 3.9 / 4.5</span>
+                  <span lang="ko">2020.03 – 2027.03 졸업 예정 · 학점 3.9 / 4.5</span>
+                </p>
               </li>
               <li>
-                <span className="k">2021</span>
-                <span className="t"><span lang="ja">大韓民国 空軍</span><span lang="ko">대한민국 공군</span></span>
-                <em lang="ja">兵役 · 満期除隊 · 2021.09 – 2023.06</em>
-                <em lang="ko">병역 · 만기 제대 · 2021.09 – 2023.06</em>
+                <div className="head">
+                  <p className="item-name"><span lang="ja">大韓民国 空軍</span><span lang="ko">대한민국 공군</span></p>
+                </div>
+                <p className="item-sub">
+                  <span lang="ja">2021.09 – 2023.06 · 兵役 · 満期除隊</span>
+                  <span lang="ko">2021.09 – 2023.06 · 병역 · 만기 제대</span>
+                </p>
               </li>
             </ol>
           </section>
 
-          <section id="certifications" className="list">
-            <h2 className="col-title">Certifications</h2>
-            <ol>
+          <section id="certifications" className="sec">
+            <h2 className="sec-title">Certifications</h2>
+            <ol className="items">
               <li>
-                <span className="k">2026</span>
-                <span className="t"><span lang="ja">情報処理技士</span><span lang="ko">정보처리기사</span></span>
-                <em lang="ja">筆記合格 · 2026.04</em>
-                <em lang="ko">필기 합격 · 2026.04</em>
+                <div className="head">
+                  <p className="item-name"><span lang="ja">情報処理技士</span><span lang="ko">정보처리기사</span></p>
+                  <span className="when">2026.04</span>
+                </div>
+                <p className="item-sub"><span lang="ja">筆記合格</span><span lang="ko">필기 합격</span></p>
               </li>
               <li>
-                <span className="k">2025</span>
-                <span className="t">SQLD</span>
-                <em lang="ja">SQL 開発者（SQL Developer）· 2025.09</em>
-                <em lang="ko">SQL 개발자 (SQL Developer) · 2025.09</em>
+                <div className="head">
+                  <p className="item-name">SQLD</p>
+                  <span className="when">2025.09</span>
+                </div>
+                <p className="item-sub"><span lang="ja">SQL 開発者（SQL Developer）</span><span lang="ko">SQL 개발자 (SQL Developer)</span></p>
               </li>
               <li>
-                <span className="k">2023</span>
-                <span className="t">JLPT N1</span>
-                <em lang="ja">日本語能力試験 · 151 点 · 2023.07</em>
-                <em lang="ko">일본어능력시험 · 151점 · 2023.07</em>
+                <div className="head">
+                  <p className="item-name">JLPT N1</p>
+                  <span className="when">2023.07</span>
+                </div>
+                <p className="item-sub"><span lang="ja">日本語能力試験 · 151 点</span><span lang="ko">일본어능력시험 · 151점</span></p>
               </li>
             </ol>
           </section>
         </div>
 
 
-        <section id="connect" className="connect">
-          <h2 className="col-title">Connect</h2>
+        <footer className="site-footer">
+          <span>© 2026 Choi Doil</span>
           <ul>
             <li><a href="mailto:dohana1205@gmail.com">dohana1205@gmail.com</a></li>
-            <li><a href="https://github.com/novvvv" {...EXTERNAL}><span className="host">github.com/</span>novvvv</a></li>
+            <li><a href="https://github.com/novvvv" {...EXTERNAL}>GitHub</a></li>
             <li><a href="https://doildev.com/" {...EXTERNAL}>doildev.com</a></li>
-            <li><a href="https://novlog.tistory.com/" {...EXTERNAL}>novlog.tistory.com</a></li>
+            <li><a href="https://novlog.tistory.com/" {...EXTERNAL}>nov.Zip</a></li>
           </ul>
-        </section>
-
-        <div className="signature" aria-hidden="true">
-          <Logo height={30} />
-        </div>
+        </footer>
       </main>
-
-      <footer className="site-footer">© 2026 Choi Doil</footer>
     </>
   );
 }

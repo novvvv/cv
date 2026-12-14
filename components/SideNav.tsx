@@ -2,21 +2,22 @@
 
 import { useEffect, useState } from "react";
 
-/* 논문 · 수상은 소개 옆 단에, 학력 · 자격은 기술 옆 단에 있으므로
-   각각 About · Skills 항목이 함께 가리킨다. */
+/* 학력 · 자격은 기술 바로 아래 몇 줄이라 Skills 가 함께 가리킨다. */
 export const SECTIONS = [
   ["about", "About"],
   ["experience", "Experience"],
   ["projects", "Projects"],
+  ["papers", "Papers"],
+  ["awards", "Awards"],
   ["activity", "Activity"],
   ["skills", "Skills"],
 ] as const;
 
-/* 우측 고정 내비. 화면 위에서 30% 지점(판정선)보다 위로 올라간 섹션 중
+/* 오른쪽 고정 내비. 화면 위에서 30% 지점(판정선)보다 위로 올라간 섹션 중
    마지막 것을 활성으로 표시한다. 스크롤 위치만으로 정하므로 오르내리는
    방향과 관계없이 같은 위치에서는 같은 항목이 켜진다. */
 export default function SideNav() {
-  const [active, setActive] = useState<string>("about");
+  const [active, setActive] = useState<string>("");
 
   useEffect(() => {
     let frame = 0;
@@ -30,7 +31,7 @@ export default function SideNav() {
         return;
       }
       const line = window.innerHeight * 0.3;
-      let current: string = SECTIONS[0][0];
+      let current = "";
       for (const [id] of SECTIONS) {
         const el = document.getElementById(id);
         if (el && el.getBoundingClientRect().top <= line) current = id;
@@ -54,7 +55,7 @@ export default function SideNav() {
   }, []);
 
   return (
-    <nav className="sidenav" aria-label="Sections">
+    <nav className="sidenav label" aria-label="Sections">
       {SECTIONS.map(([id, label]) => (
         <a key={id} href={`#${id}`} className={active === id ? "active" : undefined}>
           {label}

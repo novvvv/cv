@@ -1,8 +1,8 @@
 /* ══════════════════════════════════════════════════
    print.css — 印刷 / PDF 専用
 
-   ⌘ + P → PDF として保存 で適用されます。
-   흰 종이에 먹색으로, 메뉴·내비는 숨기고,
+   상단 바의 'PDF 저장' 또는 ⌘ + P 로 적용됩니다.
+   흰 종이에 먹색으로, 상단 바·내비는 숨기고,
    외부 링크는 URL 을 괄호로 본문에 꺼내 적는다.
    ══════════════════════════════════════════════════ */
 
@@ -24,38 +24,44 @@
   body { font-size: 9.5pt; }
   .page { width: auto; }
 
-  .menu, .sidenav, .signature { display: none; }
+  .topbar, .sidenav { display: none; }
 
-  .kicker { margin-top: 0; }
-  .title { margin-bottom: 14pt; font-size: 36pt; }
+  .hero { margin-top: 0; }
+  .title { font-size: 36pt; }
+  .lead { margin-top: 12pt; font-size: 11pt; }
+  .facts { margin-top: 14pt; font-size: 9.5pt; }
+  .metrics { margin-top: 16pt; }
+  .metric { padding: 10pt 10pt; }
+  .metric b { font-size: 24pt; }
 
-  /* 넓은 세 단은 종이 폭에 맞춘다 */
-  .wide { width: auto; margin-left: 0; transform: none; }
-  .about { margin-top: 20pt; gap: 18pt; }
-  .profile { margin-top: 28pt; }
+  .sec { margin-top: 26pt; }
+  .sec-title { margin-bottom: 14pt; font-size: 18pt; break-after: avoid; }
+  .entry + .entry { margin-top: 22pt; padding-top: 18pt; }
 
-  .block, .connect { margin-top: 30pt; }
-  .sec-title { margin-bottom: 16pt; font-size: 20pt; }
-  .sec-title::after { margin-top: 10pt; }
-  .entry + .entry { margin-top: 26pt; }
-
-  .entry-head, .item, .list li, .notes li, .stack, .shot { break-inside: avoid; }
-  .sec-title { break-after: avoid; }
+  .about p, .desc, .notes, .item-desc { font-size: 9.5pt; line-height: 1.75; }
+  .head, .items > li, .notes li, .stack, .shot, .metrics { break-inside: avoid; }
+  .head, .role, .tags { break-after: avoid; }
 
   .shot { outline-color: #CCCCCC; }
   .shot img, :root[data-theme="dark"] .shot img { filter: none; }
-  .shot-crop img { max-height: 220px; }
+  .shot-crop img { max-height: 200px; }
 
-  a[href^="http"]::after,
-  a[href^="/docs"]::after {
+  /* 링크는 URL 을 꺼내 적는다 (화면의 ↗ 대신) */
+  .links a[href^="http"]::after,
+  .links a[href^="/docs"]::after,
+  .about a[href^="http"]::after {
     content: " (" attr(href) ")";
+    margin-left: 0;
     font-size: 7pt;
     color: #666666;
     word-break: break-all;
   }
-  .connect a::after, .entry-name a::after, .item-name a::after { content: none; }
+  .facts .links a::after { content: none; }
+  .facts .links a[href*="github.com"]::after,
+  .facts .links a[href*="doildev"]::after,
+  .facts .links a[href*="tistory"]::after { content: " (" attr(href) ")"; font-size: 7pt; color: #666666; }
 
   mark { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 
-  .site-footer { padding: 18pt 0 0; }
+  .site-footer { margin-top: 24pt; padding-bottom: 0; }
 }

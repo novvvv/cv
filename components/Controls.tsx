@@ -11,7 +11,8 @@ function save(key: string, value: string) {
   } catch {}
 }
 
-/* 메뉴 끝의 테마 · 언어 버튼 (doildev.com 메뉴와 같은 모양).
+/* 상단 바의 PDF 저장 · 테마 · 언어 버튼.
+   PDF 저장은 브라우저 인쇄 창을 연다 (print.css 가 A4 지면으로 바꾼다).
    실제 전환은 <html> 의 data-lang / data-theme 속성으로만 이뤄지고,
    버튼에 보이는 글자도 CSS 가 그 속성을 보고 고른다 — 그래서 상태가
    필요 없고, 새로고침 직후에도 글자가 깜빡이지 않는다.
@@ -34,6 +35,10 @@ export default function Controls() {
 
   return (
     <>
+      <button type="button" onClick={() => window.print()}>
+        <span lang="ja">PDF 保存</span>
+        <span lang="ko">PDF 저장</span>
+      </button>
       <button type="button" onClick={toggleTheme}>
         <span className="to-light">
           <span lang="ja">ライト<span className="visually-hidden">モードに切り替え</span></span>
