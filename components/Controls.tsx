@@ -1,60 +1,85 @@
 "use client";
 
+import { useEffect, useState } from "react";
+
 type Lang = "ja" | "ko";
+type Theme = "dark" | "light";
 
 const LANG_KEY = "cv-lang";
 const THEME_KEY = "cv-theme";
 
-function save(key: string, value: string) {
-  try {
-    localStorage.setItem(key, value);
-  } catch {}
+function readAttr<T extends string>(name: string, fallback: T): T {
+  if (typeof document === "undefined") return fallback;
+  return (document.documentElement.getAttribute(name) as T) || fallback;
 }
 
-/* 상단 바의 PDF 저장 · 테마 · 언어 버튼.
-   PDF 저장은 브라우저 인쇄 창을 연다 (print.css 가 A4 지면으로 바꾼다).
-   실제 전환은 <html> 의 data-lang / data-theme 속성으로만 이뤄지고,
-   버튼에 보이는 글자도 CSS 가 그 속성을 보고 고른다 — 그래서 상태가
-   필요 없고, 새로고침 직후에도 글자가 깜빡이지 않는다.
-   - 테마 버튼: 바꿀 모드의 이름 (다크일 때 'ライト / 라이트')
-   - 언어 버튼: 지금이 아닌 다른 언어 하나 */
+/* 日本語 / 한국어 세그먼트 + Light / Dark 토글.
+   실제 전환은 <html> 의 data-lang / data-theme 속성으로만 이뤄지고
+   (CSS 가 [lang] 을 숨기고 색 토큰을 바꾼다), 여기서는 그 속성과
+   localStorage 만 관리한다. 초기값은 layout 의 부트 스크립트가 이미
+   적용해 둔 속성에서 읽는다. */
 export default function Controls() {
+  const [lang, setLang] = useState<Lang>("ja");
+  const [theme, setTheme] = useState<Theme>("light");
+
+  useEffect(() => {
+    setLang(readAttr<Lang>("data-lang", "ja"));
+    setTheme(readAttr<Theme>("data-theme", "light"));
+  }, []);
+
   function applyLang(next: Lang) {
     const r = document.documentElement;
     r.setAttribute("data-lang", next);
     r.setAttribute("lang", next);
-    save(LANG_KEY, next);
+    setLang(next);
+    try {
+      localStorage.setItem(LANG_KEY, next);
+    } catch {}
   }
 
   function toggleTheme() {
-    const r = document.documentElement;
-    const next = r.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    r.setAttribute("data-theme", next);
-    save(THEME_KEY, next);
+    const next: Theme = theme === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    setTheme(next);
+    try {
+      localStorage.setItem(THEME_KEY, next);
+    } catch {}
   }
 
   return (
-    <>
-      <button type="button" onClick={() => window.print()}>
-        <span lang="ja">PDF 保存</span>
-        <span lang="ko">PDF 저장</span>
-      </button>
-      <button type="button" onClick={toggleTheme}>
-        <span className="to-light">
-          <span lang="ja">ライト<span className="visually-hidden">モードに切り替え</span></span>
-          <span lang="ko">라이트<span className="visually-hidden"> 모드로 바꾸기</span></span>
+    <div className="controls">
+      <div className="seg" role="group" aria-label="Language">
+        <button
+          className="btn"
+          type="button"
+          lang="ja"
+          aria-pressed={lang === "ja"}
+          onClick={() => applyLang("ja")}
+        >
+          日本語
+        </button>
+        <span className="seg-sep" aria-hidden="true">
+          /
         </span>
-        <span className="to-dark">
-          <span lang="ja">ダーク<span className="visually-hidden">モードに切り替え</span></span>
-          <span lang="ko">다크<span className="visually-hidden"> 모드로 바꾸기</span></span>
-        </span>
+        <button
+          className="btn"
+          type="button"
+          lang="ko"
+          aria-pressed={lang === "ko"}
+          onClick={() => applyLang("ko")}
+        >
+          한국어
+        </button>
+      </div>
+      <button
+        className="btn"
+        type="button"
+        onClick={toggleTheme}
+        aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+        aria-pressed={theme === "dark"}
+      >
+        {theme === "dark" ? "Light" : "Dark"}
       </button>
-      <button type="button" className="lang lang-ko" lang="ko" onClick={() => applyLang("ko")}>
-        한국어
-      </button>
-      <button type="button" className="lang lang-ja" lang="ja" onClick={() => applyLang("ja")}>
-        日本語
-      </button>
-    </>
+    </div>
   );
 }

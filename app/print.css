@@ -1,67 +1,48 @@
 /* ══════════════════════════════════════════════════
-   print.css — 印刷 / PDF 専用
+   print.css — 印刷 / PDF 専用（media="print" で読み込み）
 
-   상단 바의 'PDF 저장' 또는 ⌘ + P 로 적용됩니다.
-   흰 종이에 먹색으로, 상단 바·내비는 숨기고,
-   외부 링크는 URL 을 괄호로 본문에 꺼내 적는다.
+   ⌘ + P → PDF として保存 で適用されます。
+   リンクは URL を括弧で本文に出し、
+   項目が改ページで割れないようにします。
    ══════════════════════════════════════════════════ */
 
-@page { size: A4; margin: 14mm 16mm; }
+@page { size: A4; margin: 16mm 18mm; }
 
 @media print {
   :root,
   :root[data-theme="dark"] {
-    --paper: #FFFFFF;
-    --white: #F4F4EE;
-    --ink:   #000000;
-    --soft:  #333333;
-    --muted: #666666;
+    --bg:    #FFFFFF;
+    --fg:    #000000;
+    --muted: #333333;
+    --faint: #666666;
     --rule:  #CCCCCC;
-    --mark:  #E2E2D4;
+    --bg-2:  #F2F2F2;
+    --hl:    #F8D9D9;
+    --hl-fg: #000000;
   }
 
-  html, body { background: #FFFFFF; }
-  body { font-size: 9.5pt; }
-  .page { width: auto; }
+  body { font-size: 10pt; line-height: 1.7; }
+  .page { max-width: none; padding: 0; }
 
-  .topbar, .sidenav { display: none; }
+  .topbar { display: none; }
+  .sidenav { display: none; }
 
-  .hero { margin-top: 0; }
-  .title { font-size: 36pt; }
-  .lead { margin-top: 12pt; font-size: 11pt; }
-  .facts { margin-top: 14pt; font-size: 9.5pt; }
-  .metrics { margin-top: 16pt; }
-  .metric { padding: 10pt 10pt; }
-  .metric b { font-size: 24pt; }
+  section { margin-top: 1.6rem; page-break-inside: auto; }
+  h2 { margin-bottom: 0.8rem; }
+  .row { page-break-inside: avoid; break-inside: avoid; }
+  .shot { border-color: #CCCCCC; }
 
-  .sec { margin-top: 26pt; }
-  .sec-title { margin-bottom: 14pt; font-size: 18pt; break-after: avoid; }
-  .entry + .entry { margin-top: 22pt; padding-top: 18pt; }
-
-  .about p, .desc, .notes, .item-desc { font-size: 9.5pt; line-height: 1.75; }
-  .head, .items > li, .notes li, .stack, .shot, .metrics { break-inside: avoid; }
-  .head, .role, .tags { break-after: avoid; }
-
-  .shot { outline-color: #CCCCCC; }
-  .shot img, :root[data-theme="dark"] .shot img { filter: none; }
-  .shot-crop img { max-height: 200px; }
-
-  /* 링크는 URL 을 꺼내 적는다 (화면의 ↗ 대신) */
-  .links a[href^="http"]::after,
-  .links a[href^="/docs"]::after,
-  .about a[href^="http"]::after {
+  a { text-decoration: none; color: #000000; }
+  a[href^="http"]::after,
+  a[href^="mailto"]::after {
     content: " (" attr(href) ")";
-    margin-left: 0;
-    font-size: 7pt;
+    font-size: 7.5pt;
     color: #666666;
     word-break: break-all;
   }
-  .facts .links a::after { content: none; }
-  .facts .links a[href*="github.com"]::after,
-  .facts .links a[href*="doildev"]::after,
-  .facts .links a[href*="tistory"]::after { content: " (" attr(href) ")"; font-size: 7pt; color: #666666; }
+  .connect a::after, .name::after { content: none; }
 
-  mark { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  footer { margin-top: 1.5rem; }
 
-  .site-footer { margin-top: 24pt; padding-bottom: 0; }
+  mark { color: #000000; background: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; background-image: linear-gradient(transparent 32%, #F8D9D9 32%, #F8D9D9 92%, transparent 92%); }
 }
