@@ -30,7 +30,7 @@
 
 .topbar-right { margin-left: auto; min-width: 0; display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; align-items: center; justify-content: flex-end; }
 
-/* GitHub · Tistory — 토글 버튼과 같은 회색 톤, 호버 시 밝게 */
+/* GitHub · doildev · Tistory — 토글 버튼과 같은 회색 톤, 호버 시 밝게 */
 .site-links { display: flex; gap: 0.9rem; align-items: center; }
 .site-links a {
   letter-spacing: 0.04em;
@@ -391,7 +391,7 @@ a.name:hover { text-decoration: underline; text-decoration-color: var(--fg); }
   width: 100%;
   height: auto;
 }
-/* 스크린샷 그룹 라벨 (Web / iOS) */
+/* 스크린샷 그룹 라벨 (Web / macOS) */
 .shot-label {
   margin: 0.9rem 0 -0.5rem;
   font-size: 0.66rem;
@@ -399,25 +399,15 @@ a.name:hover { text-decoration: underline; text-decoration-color: var(--fg); }
   text-transform: uppercase;
   color: var(--faint);
 }
-/* 모바일 캡처 4장 — 나란히, 좁으면 옆으로 스크롤 */
-.shots-mobile {
+/* macOS 캡처 2장 — 가로세로비만큼 폭을 나눠 높이를 맞춘다 */
+.shots-mac {
   display: flex;
   gap: 0.6rem;
   margin-top: 0.9rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
 }
-.shots-mobile::-webkit-scrollbar { display: none; }
-.shots-mobile .shot {
-  flex: 0 0 calc((100% - 1.8rem) / 4);
-  margin: 0;
-  scroll-snap-align: start;
-}
-@media (max-width: 560px) {
-  .shots-mobile .shot { flex-basis: 46%; }
-}
+#projects .shots-mac .shot { margin: 0; min-width: 0; }
+.shots-mac .shot:first-child { flex: 1.0667 1 0; }
+.shots-mac .shot:last-child { flex: 0.5313 1 0; }
 
 /* 세로로 긴 캡처는 위쪽 기준으로 잘라 보여준다 */
 .shot-crop img {

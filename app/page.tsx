@@ -28,18 +28,18 @@ export default function Page() {
 
           <h3><span lang="ja">失敗の前で学んだ、リーダーと仲間の役割</span><span lang="ko">실패 앞에서 배운 리더와 동료의 역할</span></h3>
           <p lang="ja">
-            約 90 名規模のセキュリティサークル「Nimda Security」の部長と、複数のプロジェクトのリーダーを務める中で定めたリーダーシップの基準は「責任感」です。部長時代、サークルのウェブサイトのデータが消失した事故は、その基準を言葉ではなく行動で証明しなければならない瞬間でした。この経験から、開発者が扱うデータはユーザーの信頼そのものであり、それを守ることは機能の実装よりも先に来るべきだと学びました。以来、予期しない障害に直面したときは原因を隠したり後回しにしたりせず透明に共有し、問題から目をそらさず最後まで責任を持つことをモットーにしています。
+            約 90 名規模のセキュリティサークル「Nimda Security」の部長と、複数のプロジェクトのリーダーを務める中で定めた基準は「責任感」です。部長時代、決済トラブルとバックアップの不在が重なり、サークルのウェブサイトのデータを失いました。このとき、開発者が扱うデータはユーザーの信頼そのものであり、それを守ることは機能の実装よりも先に来るべきだと学びました。その後、定期バックアップとログを備えたプラットフォームとしてサイトを作り直しました。今も障害に直面したときは、原因を隠したり後回しにしたりせず透明に共有し、最後まで責任を持つことをモットーにしています。
           </p>
           <p lang="ko">
-            약 90명 규모의 보안 동아리 'Nimda Security' 회장과 여러 프로젝트의 팀장을 맡으며 세운 리더십의 기준은 '책임감'입니다. 회장 시절 동아리 웹사이트의 데이터가 소실된 사고는 그 기준을 말이 아니라 행동으로 증명해야 했던 순간이었습니다. 이 경험으로 개발자가 다루는 데이터는 곧 사용자의 신뢰이며, 그것을 지키는 일이 기능 구현보다 먼저라는 것을 배웠습니다. 이후로 예기치 못한 장애를 만나면 원인을 숨기거나 미루지 않고 투명하게 공유하며, 문제를 직면하고 끝까지 책임지는 것을 모토로 삼고 있습니다.
+            약 90명 규모의 보안 동아리 'Nimda Security' 회장과 여러 프로젝트의 팀장을 맡으며 세운 기준은 '책임감'입니다. 회장 시절, 결제 문제와 백업 부재가 겹쳐 동아리 웹사이트의 데이터를 잃었습니다. 그때 개발자가 다루는 데이터는 곧 사용자의 신뢰이며, 그것을 지키는 일이 기능 구현보다 먼저라는 것을 배웠습니다. 이후 정기 백업과 로깅을 갖춘 플랫폼으로 사이트를 다시 만들었습니다. 지금도 장애를 만나면 원인을 숨기거나 미루지 않고 투명하게 공유하며, 끝까지 책임지는 것을 모토로 삼고 있습니다.
           </p>
 
           <h3><span lang="ja">AI 時代、記録で鍛えた基礎力</span><span lang="ko">AI 시대, 기록으로 다져온 기본기</span></h3>
           <p lang="ja">
-            コードを素早く手に入れられる時代だからこそ、そのコードが自分たちのシステムに合っているかを判断し、ボトルネックを見つけて解決する力は、開発者の基礎力から生まれると考えています。その力を養うため、技術ブログ <a className="link" href="https://novlog.tistory.com/" target="_blank" rel="noopener">nov.Zip<svg className="link-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg></a> に学習の過程とトラブルシューティングを継続的に記録してきました。答えをそのまま持ってくるのではなく、なぜそう動くのかを自分の言葉で整理し直した 380 本余りの記事と累計 41 万 PV は、その過程の成果です。小手先の技ではなく原理をつかむ基礎力を土台に、実務でも仲間が安心して任せられるシステムに責任を持ちます。
+            コードを素早く手に入れられる時代だからこそ、そのコードが自分たちのシステムに合っているかを判断し、ボトルネックを見つけて解決する力は、開発者の基礎力から生まれると考えています。そのため、答えをそのまま写すのではなく、自ら試して原理に納得し、自分の言葉で説明し直すことを大切にしています。2021 年から技術ブログ <a className="link" href="https://novlog.tistory.com/" target="_blank" rel="noopener">nov.Zip<svg className="link-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg></a> に書いてきた記事は 380 本余り、累計訪問は 42 万を超えました。今は自作のブログ <a className="link" href="https://doildev.com/" target="_blank" rel="noopener">doildev<svg className="link-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg></a> でも記録を続けています。小手先の技ではなく原理をつかむ基礎力を土台に、実務でも仲間が安心して任せられるシステムに責任を持ちます。
           </p>
           <p lang="ko">
-            코드를 빠르게 얻을 수 있는 시대일수록, 그 코드가 우리 시스템에 맞는지 판단하고 병목을 찾아 해결하는 힘은 개발자의 기본기에서 나온다고 생각합니다. 이 힘을 기르기 위해 기술 블로그 <a className="link" href="https://novlog.tistory.com/" target="_blank" rel="noopener">nov.Zip<svg className="link-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg></a>에 학습 과정과 트러블슈팅을 꾸준히 기록해 왔습니다. 답을 그대로 가져오는 데서 멈추지 않고 왜 이렇게 동작하는지 제 언어로 다시 정리한 380여 편의 글과 누적 41만 조회수는 그 과정의 결과물입니다. 요령보다 원리를 붙드는 기본기를 바탕으로, 실무에서도 동료들이 믿고 맡길 수 있는 시스템을 책임지겠습니다.
+            코드를 빠르게 얻을 수 있는 시대일수록, 그 코드가 우리 시스템에 맞는지 판단하고 병목을 찾아 해결하는 힘은 개발자의 기본기에서 나온다고 생각합니다. 그래서 답을 그대로 옮기지 않고, 직접 부딪히며 원리를 납득한 뒤 제 언어로 다시 풀어내는 것을 중요하게 생각합니다. 2021년부터 기술 블로그 <a className="link" href="https://novlog.tistory.com/" target="_blank" rel="noopener">nov.Zip<svg className="link-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg></a>에 쓴 글은 380여 편, 누적 방문은 42만을 넘었고, 지금은 직접 만든 블로그 <a className="link" href="https://doildev.com/" target="_blank" rel="noopener">doildev<svg className="link-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg></a>에서도 기록을 이어 가고 있습니다. 요령보다 원리를 붙드는 기본기를 바탕으로, 실무에서도 동료들이 믿고 맡길 수 있는 시스템을 책임지겠습니다.
           </p>
         </div>
 
@@ -249,8 +249,8 @@ export default function Page() {
               <span className="when"><span className="badge badge-type"><span lang="ja">チーム</span><span lang="ko">팀 프로젝트</span></span><span className="badge badge-when">2025.09 – 2026.03</span></span>
             </div>
             <p className="role">
-              <span lang="ja">セキュリティサークルのコミュニティ · BE 3 · FE 2</span>
-              <span lang="ko">보안 동아리 커뮤니티 · BE 3 · FE 2</span>
+              <span lang="ja">セキュリティサークルのコミュニティ · 運営プラットフォーム · BE 4 · FE 2</span>
+              <span lang="ko">보안 동아리 커뮤니티 · 운영 플랫폼 · BE 4 · FE 2</span>
               <span className="badge">Team Leader</span><span className="badge">Backend Engineer</span>
             </p>
             <p className="links">
@@ -258,13 +258,22 @@ export default function Page() {
               <a className="badge badge-doc" href="https://nimda.kr" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" strokeWidth="2"/></svg><span lang="ja">nimda.kr · 稼働中</span><span lang="ko">nimda.kr · 운영 중</span></a>
             </p>
             <p className="desc">
-              <span lang="ja">外部ホスティングで運用していた旧サークルサイトが、決済トラブルとバックアップ不在によりデータを失ったことを受け、同じ失敗を繰り返さないために、バックエンドの部員をメンタリングしながらコミュニティプラットフォームを一から企画し直して再構築しました。学生でも維持できる費用を基準に AWS Lightsail へインフラを移し、定期バックアップとロギングパイプラインを備えて、障害時にすぐ原因を追跡し復旧できるようにしています。掲示板・部員管理・大会運営を一つにまとめ、現在も実運用中で、セキュリティ強化とコミュニティ機能の拡張に向けたリファクタリングを進めています。</span>
-              <span lang="ko">외부 호스팅으로 운영하던 기존 동아리 사이트가 결제 문제와 백업 부재로 데이터를 잃은 뒤, 같은 실수를 반복하지 않기 위해 백엔드 부원들을 멘토링하며 커뮤니티 플랫폼을 처음부터 다시 기획해 재구축했습니다. 학생 수준에서 유지 가능한 비용을 기준으로 AWS Lightsail로 인프라를 옮기고, 정기 백업과 로깅 파이프라인을 두어 장애 시 원인 추적과 복구가 바로 가능하게 했습니다. 게시판·부원 관리·대회 운영을 한곳에 모아 지금도 실제로 운영 중이며, 보안 강화와 커뮤니티 기능 확장을 위한 리팩터링을 이어가고 있습니다.</span>
+              <span lang="ja">外部ホスティングで運用していた旧サークルサイトが、決済トラブルとバックアップの不在によりデータを失ったことを受け、同じ失敗を繰り返さないために一から作り直したプラットフォームです。散らばっていたお知らせ・資料共有、会員管理、活動記録、学内大会の運営を一つにまとめ、2025 年 11 月には初のサークル大会 NimdaCon を開催しました。チームリーダーとしてバックエンドの部員をメンタリングしながら、会員認証・権限と初期のデプロイ環境を担当しました。学生でも維持できる費用を基準に AWS Lightsail 1 台で運用し、定期バックアップとログを備えて、障害時に原因を追跡し復旧できるようにしています。</span>
+              <span lang="ko">외부 호스팅으로 운영하던 기존 동아리 사이트가 결제 문제와 백업 부재로 데이터를 잃은 뒤, 같은 실수를 반복하지 않기 위해 처음부터 다시 만든 플랫폼입니다. 흩어져 있던 공지·자료 공유, 회원 관리, 활동 기록, 교내 대회 운영을 한곳에 모았고, 2025년 11월에는 첫 동아리 대회 님다콘을 열었습니다. 팀장으로서 백엔드 부원들을 멘토링하며 회원 인증·권한과 초기 배포 환경을 맡았습니다. 학생 수준에서 유지 가능한 비용을 기준으로 AWS Lightsail 한 대에서 운영하고, 정기 백업과 로깅을 두어 장애 시 원인을 추적하고 복구할 수 있게 했습니다.</span>
             </p>
+            <ul className="notes">
+              <li lang="ja">承認制の会員登録、<code>HttpOnly</code> Cookie ベースの JWT 認証、役割別の権限を Spring Security で初期設計</li>
+              <li lang="ko">승인제 가입, <code>HttpOnly</code> 쿠키 기반 JWT 인증, 역할별 권한을 Spring Security로 초기 설계</li>
+              <li lang="ja">カテゴリドメインと掲示板の一覧・固定記事・人気記事 API を実装し、Flyway を導入して DB スキーマの変更をバージョン管理</li>
+              <li lang="ko">카테고리 도메인과 게시판 목록·고정글·인기글 API를 구현하고, Flyway를 도입해 DB 스키마 변경을 버전으로 관리</li>
+              <li lang="ja">Docker Compose · Nginx（SSL・セキュリティヘッダー）· GitHub Actions で初期のデプロイ環境を構築</li>
+              <li lang="ko">Docker Compose · Nginx(SSL·보안 헤더) · GitHub Actions로 초기 배포 환경 구축</li>
+            </ul>
             <dl className="stack">
-              <dt>Backend</dt><dd>Java · Spring Boot · JPA · MySQL · Redis</dd>
-              <dt>Frontend</dt><dd>React · Next.js</dd>
-              <dt>Infra</dt><dd>Docker · Nginx · AWS Lightsail · RDS</dd>
+              <dt>Backend</dt><dd>Java 17 · Spring Boot 3 · Spring Security · JPA · Flyway</dd>
+              <dt>Data</dt><dd>MySQL · Redis</dd>
+              <dt>Frontend</dt><dd>React · TypeScript · Next.js</dd>
+              <dt>Infra</dt><dd>AWS Lightsail · S3 · Docker Compose · Nginx · Vercel</dd>
             </dl>
             <figure className="shot shot-crop">
               <img src="assets/nimda.png" alt="NIMDA 메인 화면" width="1020" height="951" loading="lazy" />
@@ -285,8 +294,8 @@ export default function Page() {
               <a className="badge badge-doc" href="https://github.com/novvvv/RagBlog" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85 0 1.71.12 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg><span lang="ja">GitHub</span><span lang="ko">GitHub</span></a>
             </p>
             <p className="desc">
-              <span lang="ja">運営している技術ブログの記事の中から読者が欲しい情報にすぐたどり着けるよう、ブログの内容を根拠に答える AI チャットボットの導入を企画しました。ところが既存の単純なテキスト分割をそのまま使うと、技術文書の核であるコードブロックや表の構造が途切れ、文脈が崩れてしまいました。これを解決するため、ウェブ文書の構造を保ったまま検索・回答する RAG パイプラインを自ら設計し、375 件の記事で評価しました。その結果、回答が根拠に忠実な度合い（Faithfulness）が <strong>0.75 から 0.85</strong> に上がり、<strong>1.2B の小型モデル</strong>でも GPT-4o と同等の品質を確認して、KCC 2026 の論文につながりました。<a href="#papers">→ KCC 2026 論文</a></span>
-              <span lang="ko">운영 중인 기술 블로그의 글 속에서 독자가 원하는 정보를 바로 찾을 수 있도록, 블로그 내용을 근거로 답하는 AI 챗봇 도입을 기획했습니다. 그런데 기존 단순 텍스트 분할을 그대로 쓰면 기술 문서의 핵심인 코드 블록과 표의 구조가 끊겨 문맥이 무너졌습니다. 이를 해결하기 위해 웹 문서의 구조를 보존한 채 검색하고 답하는 RAG 파이프라인을 직접 설계하고, 375개 포스트로 평가했습니다. 그 결과 답변의 근거 충실도(Faithfulness)가 <strong>0.75에서 0.85</strong>로 올랐고, <strong>1.2B 소형 모델</strong>로도 GPT-4o와 대등한 품질을 확인해 KCC 2026 논문으로 이어졌습니다. <a href="#papers">→ KCC 2026 논문</a></span>
+              <span lang="ja">運営している技術ブログの記事の中から読者が欲しい情報にすぐたどり着けるよう、ブログの内容を根拠に答える AI チャットボットの導入を企画しました。ところが既存の単純なテキスト分割をそのまま使うと、技術文書の核であるコードブロックや表の構造が途切れ、文脈が崩れてしまいました。これを解決するため、ウェブ文書の構造を保ったまま検索・回答する RAG パイプラインを自ら設計し、375 件の記事で評価しました。その結果、回答が根拠に忠実な度合い（Faithfulness）が <strong>0.747 から 0.851</strong> に上がり、<strong>1.2B の小型モデル</strong>でも GPT-4o と同等の品質を確認して、KCC 2026 の論文につながりました。<a href="#papers">→ KCC 2026 論文</a></span>
+              <span lang="ko">운영 중인 기술 블로그의 글 속에서 독자가 원하는 정보를 바로 찾을 수 있도록, 블로그 내용을 근거로 답하는 AI 챗봇 도입을 기획했습니다. 그런데 기존 단순 텍스트 분할을 그대로 쓰면 기술 문서의 핵심인 코드 블록과 표의 구조가 끊겨 문맥이 무너졌습니다. 이를 해결하기 위해 웹 문서의 구조를 보존한 채 검색하고 답하는 RAG 파이프라인을 직접 설계하고, 375개 포스트로 평가했습니다. 그 결과 답변의 근거 충실도(Faithfulness)가 <strong>0.747에서 0.851</strong>로 올랐고, <strong>1.2B 소형 모델</strong>로도 GPT-4o와 대등한 품질을 확인해 KCC 2026 논문으로 이어졌습니다. <a href="#papers">→ KCC 2026 논문</a></span>
             </p>
             <ul className="notes">
               <li lang="ja">HTML 見出し（h1–h4）基準の階層的チャンキング + コード・表ブロックの分離で、分割時の文脈断絶を防止</li>
@@ -301,59 +310,91 @@ export default function Page() {
               <dt>Eval</dt><dd>RAGAS</dd>
               <dt>Web</dt><dd>Next.js · FastAPI · MongoDB</dd>
             </dl>
-            <figure className="shot shot-crop">
-              <img src="assets/ragblog.png" alt="RagBlog — 글과 RAG 챗봇 화면" width="1128" height="902" loading="lazy" />
+          </div>
+
+          <div className="row">
+            <div className="head">
+              <a className="name" href="https://doildev.com/">doildev Tech Blog</a>
+              <span className="when"><span className="badge badge-type"><span lang="ja">個人</span><span lang="ko">개인 프로젝트</span></span><span className="badge badge-when"><span lang="ja">2026.12 – 運用中</span><span lang="ko">2026.12 – 운영 중</span></span></span>
+            </div>
+            <p className="role">
+              <span lang="ja">エディタからデプロイまで自作した技術ブログ</span>
+              <span lang="ko">편집기부터 배포까지 직접 만든 기술 블로그</span>
+              <span className="badge">Full Stack</span>
+            </p>
+            <p className="links">
+              <a className="badge badge-doc" href="https://github.com/novvvv/rag-blog-improved" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85 0 1.71.12 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg><span lang="ja">GitHub</span><span lang="ko">GitHub</span></a>
+              <a className="badge badge-doc" href="https://doildev.com/" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" strokeWidth="2"/></svg><span lang="ja">doildev.com · 稼働中</span><span lang="ko">doildev.com · 운영 중</span></a>
+            </p>
+            <p className="desc">
+              <span lang="ja">フレームワークを使わず、PHP と SQLite で作った技術ブログです。自動で下書き保存するエディタ、画像アップロード、タグ、コメントなど、書き続けるために必要な機能を自ら設計し、AWS に Docker でデプロイして運用しています。RagBlog で作った RAG チャットボットをこのブログへ移す準備も進めています。チャットボットの前段に置くプロンプトインジェクション検知フィルターと再学習パイプラインはリポジトリに実装済みで、公開中のサービスにはまだ適用していません。</span>
+              <span lang="ko">프레임워크 없이 PHP와 SQLite로 만든 기술 블로그입니다. 자동 임시저장 편집기, 사진 업로드, 태그, 댓글처럼 꾸준히 쓰는 데 필요한 기능을 직접 설계하고, AWS에 Docker로 배포해 운영하고 있습니다. RagBlog에서 만든 RAG 챗봇을 이 블로그로 옮기는 준비도 하고 있습니다. 챗봇 앞단에 둘 프롬프트 인젝션 탐지 필터와 재학습 파이프라인은 레포에 구현해 두었고, 공개 중인 서비스에는 아직 적용하지 않았습니다.</span>
+            </p>
+            <ul className="notes">
+              <li lang="ja">本文はすべてエスケープしたうえで許可したタグだけを戻す、制限付き Markdown で XSS を防止。状態を変えるリクエストはすべて CSRF トークンを検証</li>
+              <li lang="ko">본문은 전부 이스케이프한 뒤 허용한 태그만 되살리는 제한된 마크다운으로 XSS를 막고, 상태를 바꾸는 요청은 모두 CSRF 토큰을 검증</li>
+              <li lang="ja">アップロード画像はファイルの中身で形式を確認し、サーバーで描き直して保存（GIF を除く）。偽装ファイルを弾き、EXIF の位置情報も除去</li>
+              <li lang="ko">업로드한 사진은 파일 내용으로 형식을 확인하고 서버에서 다시 그려 저장(GIF 제외). 위장 파일을 걸러 내고 EXIF 위치 정보도 제거</li>
+              <li lang="ja">キャップストーンのチームプロジェクトから始めた検知フィルターを発展させ、応答がなければ質問を遮断する fail-closed 構造と、レビュー → 再学習 → 自動ゲート → 承認 → デプロイ・ロールバックの MLOps パイプラインを実装</li>
+              <li lang="ko">캡스톤 팀 프로젝트에서 시작한 탐지 필터를 발전시켜, 필터가 응답하지 않으면 질문을 막는 fail-closed 구조와 검토 → 재학습 → 자동 관문 → 승인 → 배포·롤백의 MLOps 파이프라인 구현</li>
+            </ul>
+            <dl className="stack">
+              <dt>Blog</dt><dd>PHP 8 · SQLite · JavaScript</dd>
+              <dt>AI</dt><dd>Python · FastAPI · scikit-learn · Ollama</dd>
+              <dt>Infra</dt><dd>AWS · Docker · Caddy (FrankenPHP)</dd>
+            </dl>
+            <figure className="shot">
+              <img src="assets/doildev.webp" alt="doildev.com 메인 화면" width="2160" height="1150" loading="lazy" />
             </figure>
           </div>
 
           <div className="row">
             <div className="head">
-              <a className="name" href="https://github.com/novvvv/nyaki">nyaki Vocabulary App</a>
+              <a className="name" href="https://nyaki.kr">Nyaki Vocabulary App</a>
               <span className="when"><span className="badge badge-type"><span lang="ja">個人</span><span lang="ko">개인 프로젝트</span></span><span className="badge badge-when"><span lang="ja">2026.07 – 開発中</span><span lang="ko">2026.07 – 개발 진행 중</span></span></span>
             </div>
             <p className="role">
-              <span lang="ja">Web と iOS で同期するクロスプラットフォーム単語帳</span>
-              <span lang="ko">웹과 iOS가 동기화되는 크로스플랫폼 단어장</span>
+              <span lang="ja">Web・スマホ（PWA）・macOS で使うミニマルな単語帳</span>
+              <span lang="ko">웹·휴대폰(PWA)·macOS에서 쓰는 미니멀 단어장</span>
               <span className="badge">Full Stack</span>
             </p>
             <p className="links">
               <a className="badge badge-doc" href="https://github.com/novvvv/nyaki" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85 0 1.71.12 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg><span lang="ja">GitHub</span><span lang="ko">GitHub</span></a>
+              <a className="badge badge-doc" href="https://nyaki.kr" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" strokeWidth="2"/></svg><span lang="ja">nyaki.kr · 稼働中</span><span lang="ko">nyaki.kr · 운영 중</span></a>
             </p>
             <p className="desc">
-              <span lang="ja">外国語の勉強が好きで、これまで数多くの単語アプリを使ってきました。机では Web、外ではスマホと場面が分かれるのに、同じ単語帳が Web とアプリの間でつながらないのがいつも不満でした。そこで Web と iOS で同じ単語帳をリアルタイムに同期し、街で見かけた単語を OCR でその場に保存できる自分専用の単語帳を作ることにしました。地下鉄のように通信が不安定な場所でも学習が途切れないよう、モバイルはオフライン優先で設計し、接続が戻れば変更分だけを送ります。単語登録から復習まで、自分が毎日使うことを前提に作っている進行中のプロジェクトです。</span>
-              <span lang="ko">외국어 공부를 좋아해서 여러 단어 앱을 써 봤습니다. 책상에서는 웹, 밖에서는 폰으로 쓰는데 같은 단어장이 웹과 앱 사이에서 이어지지 않는 점이 늘 아쉬웠습니다. 그래서 웹과 iOS에서 같은 단어장을 실시간으로 동기화하고, 길에서 마주친 단어를 OCR로 그 자리에서 저장할 수 있는 제 전용 단어장을 만들기로 했습니다. 지하철처럼 통신이 불안정한 곳에서도 학습이 끊기지 않도록 모바일은 오프라인 우선으로 설계했고, 연결이 돌아오면 변경분만 보냅니다. 단어 등록부터 복습까지 제가 매일 쓰는 것을 전제로 만들고 있는 진행 중인 프로젝트입니다.</span>
+              <span lang="ja">外国語の勉強が好きで、単語アプリをいくつも使ううちに、自分専用の単語帳を作ることにしました。Flutter アプリとして始め、今は一つのサーバーを Web、スマホのホーム画面アプリ（PWA）、macOS アプリが共有する構成に作り替えています。単語は Web で整理し、画面で出会った文は macOS アプリでキャプチャすると、端末内で読み取って翻訳し、そのまま単語帳に保存できます。復習は SM-2 間隔反復で日程を決め、設定した時刻に通知します。単語の登録から復習まで、自分が毎日使うことを前提に作っている進行中のプロジェクトです。</span>
+              <span lang="ko">외국어 공부를 좋아해서 여러 단어 앱을 써 보다가 제 전용 단어장을 만들기로 했습니다. Flutter 앱으로 시작해, 지금은 하나의 서버를 웹, 휴대폰 홈 화면 앱(PWA), macOS 앱이 함께 쓰는 구조로 바꿨습니다. 단어는 웹에서 정리하고, 화면에서 만난 글은 macOS 앱으로 캡처하면 기기 안에서 읽고 번역해 바로 단어장에 저장합니다. 복습은 SM-2 간격 반복으로 일정을 잡고 정해 둔 시간에 알려 줍니다. 단어 등록부터 복습까지 제가 매일 쓰는 것을 전제로 만들고 있는 진행 중인 프로젝트입니다.</span>
             </p>
             <ul className="notes">
-              <li lang="ja">モバイルは Drift（SQLite）ローカル DB でオフライン完結。変更は outbox に溜め、接続時に <code>SyncCoordinator</code> が送信し、サーバーは変更カーソルを保持してアプリは前回カーソル以降の差分だけを受け取る</li>
-              <li lang="ko">모바일은 Drift(SQLite) 로컬 DB로 오프라인에서 완결. 변경은 outbox에 쌓아 두고 연결 시 <code>SyncCoordinator</code>가 전송하며, 서버는 변경 커서를 유지해 앱은 마지막 커서 이후 변경분만 받아감</li>
-              <li lang="ja">サーバーを source of truth とし、Web は直接 CRUD。削除はソフトデリート、同じ単語が両側で編集された衝突は <code>updated_at</code> で解決</li>
-              <li lang="ko">서버를 source of truth로 두고 웹은 직접 CRUD. 삭제는 소프트 딜리트, 같은 단어가 양쪽에서 수정된 충돌은 <code>updated_at</code>으로 해결</li>
-              <li lang="ja">ポイントのように累積する報酬値はサーバーが権威的に計算し、last-write-wins の同期で値が上書きされる衝突を回避</li>
-              <li lang="ko">포인트처럼 누적되는 보상 값은 서버가 권한을 갖고 계산해, last-write-wins 동기화로 값이 덮어써지는 충돌을 방지</li>
-              <li lang="ja">復習の間隔は SM-2 間隔反復アルゴリズムで計算</li>
-              <li lang="ko">복습 주기는 SM-2 간격 반복 알고리즘으로 계산</li>
-              <li lang="ja">Firebase トークン認証でユーザーごとにデータを分離</li>
-              <li lang="ko">Firebase 토큰 인증으로 사용자별 데이터 격리</li>
+              <li lang="ja">macOS アプリは選んだ範囲を Apple Vision で OCR し、Apple 翻訳で訳す。読み取りと翻訳はすべて端末内で完結し、外部送信なし</li>
+              <li lang="ko">macOS 앱은 고른 영역을 Apple Vision으로 OCR하고 Apple 번역으로 옮김. 읽기와 번역은 모두 기기 안에서 끝나 외부 전송 없음</li>
+              <li lang="ja">macOS 15 では翻訳セッションを SwiftUI のビューからしか取得できない制約を、見えないウィンドウで翻訳する Swift ヘルパーを作り Electron から呼び出して解決</li>
+              <li lang="ko">macOS 15에서 번역 세션을 SwiftUI 화면에서만 받을 수 있는 제약을, 보이지 않는 창에서 번역하는 Swift 도우미를 만들어 Electron에서 호출하는 방식으로 해결</li>
+              <li lang="ja">単語や文を質問できる AI チャット（Claude Haiku）は、呼び出しごとにチケットを差し引いて使用量と API コストに上限を設定。会話履歴は Mac とスマホで共有</li>
+              <li lang="ko">단어와 문장을 물어보는 AI 채팅(Claude Haiku)은 호출마다 티켓을 차감해 사용량과 API 비용의 상한을 관리. 대화 기록은 맥과 휴대폰이 공유</li>
+              <li lang="ja"><code>(id, user_id)</code> 複合主キーと Firebase トークン検証でユーザーごとにデータを分離。カード写真は署名付き URL で R2 と直接やり取り</li>
+              <li lang="ko"><code>(id, user_id)</code> 복합 PK와 Firebase 토큰 검증으로 사용자별 데이터 격리. 카드 사진은 서명 URL로 R2와 직접 주고받음</li>
+              <li lang="ja">API は GitHub Actions がテストを通してから自動デプロイし、API コンテナだけを再ビルド</li>
+              <li lang="ko">API는 GitHub Actions가 테스트를 통과시킨 뒤 자동 배포하고, API 컨테이너만 다시 빌드</li>
             </ul>
             <dl className="stack">
-              <dt>Mobile</dt><dd>Flutter · Dart · Drift (SQLite)</dd>
-              <dt>Web</dt><dd>Next.js · TypeScript</dd>
-              <dt>Backend</dt><dd>FastAPI · PostgreSQL · Firebase Auth</dd>
-              <dt>Infra</dt><dd>Docker · AWS Lightsail · GitHub Actions</dd>
+              <dt>Web</dt><dd>Next.js · React · TypeScript · Tailwind CSS · PWA · Web Push</dd>
+              <dt>Desktop</dt><dd>Electron · Swift (Apple Vision, Translation)</dd>
+              <dt>Backend</dt><dd>FastAPI · PostgreSQL · SQLAlchemy · Firebase Auth · Anthropic API</dd>
+              <dt>Infra</dt><dd>AWS Lightsail · Docker · Caddy · Cloudflare Workers / R2 · GitHub Actions</dd>
             </dl>
             <p className="shot-label">Web</p>
             <figure className="shot">
-              <img src="assets/nyaki.png" alt="nyaki 웹 테스트 화면" width="1253" height="747" loading="lazy" />
+              <img src="assets/nyaki-web.webp" alt="Nyaki 웹 대시보드" width="2400" height="1500" loading="lazy" />
             </figure>
-            <p className="shot-label">iOS · Flutter</p>
-            <div className="shots-mobile">
-              <figure className="shot"><img src="assets/nyaki-app-1.png" alt="nyaki 앱 홈" width="640" height="1243" loading="lazy" /></figure>
-              <figure className="shot"><img src="assets/nyaki-app-2.png" alt="nyaki 앱 퀘스트" width="640" height="1243" loading="lazy" /></figure>
-              <figure className="shot"><img src="assets/nyaki-app-3.png" alt="nyaki 앱 테스트" width="640" height="1243" loading="lazy" /></figure>
-              <figure className="shot"><img src="assets/nyaki-app-4.png" alt="nyaki 앱 마이페이지" width="640" height="1243" loading="lazy" /></figure>
+            <p className="shot-label">macOS</p>
+            <div className="shots-mac">
+              <figure className="shot"><img src="assets/nyaki-mac-chat.png" alt="Nyaki macOS 앱 채팅 화면" width="1200" height="1125" loading="lazy" /></figure>
+              <figure className="shot"><img src="assets/nyaki-mac-review.png" alt="Nyaki macOS 앱 복습 화면" width="680" height="1280" loading="lazy" /></figure>
             </div>
           </div>
-      </section>
+        </section>
 
 
         <section id="activity">
@@ -421,27 +462,12 @@ export default function Page() {
 
           <div className="row">
             <div className="head">
-              <a className="name" href="https://doildev.com/">doildev</a>
-              <span className="when">2026 – Now</span>
-            </div>
-            <p className="role">
-              <span lang="ja">技術ブログ · RAG チャットボット</span>
-              <span lang="ko">기술 블로그 · RAG 챗봇</span>
-            </p>
-            <p className="desc">
-              <span lang="ja">nov.Zip とは別に新しく開いた技術ブログです。CS の概念からトラブルシューティング、プロジェクトの経験までを自分の言葉で整理し直し、記事を根拠に答える RAG チャットボットやセキュリティフィルターなど、新しい試みを自ら実装して一緒に運用しています。</span>
-              <span lang="ko">nov.Zip과는 별개로 새로 연 기술 블로그입니다. CS 개념부터 트러블슈팅, 프로젝트 경험을 제 언어로 다시 정리하고, 글을 근거로 답하는 RAG 챗봇과 보안 필터 등 새로운 시도를 직접 구현해 함께 운영하고 있습니다.</span>
-            </p>
-          </div>
-
-          <div className="row">
-            <div className="head">
               <a className="name" href="https://novlog.tistory.com/">nov.Zip</a>
               <span className="when">2021 – Now</span>
             </div>
             <p className="role">
-              <span lang="ja">技術ブログ · 382 本 · 累計 41 万 PV</span>
-              <span lang="ko">기술 블로그 · 382편 · 누적 41만 PV</span>
+              <span lang="ja">技術ブログ · 389 本 · 累計訪問 42 万</span>
+              <span lang="ko">기술 블로그 · 389편 · 누적 방문 42만</span>
             </p>
             <p className="desc">
               <span lang="ja">Spring、AWS などバックエンド技術の動作原理と学習の過程を継続的に記録してきました。この記録をデータセットとして、ブログの内容を根拠に答える RAG チャットボット（RagBlog）を自作し、KCC 2026 の論文発表へと発展させました。<a href="#projects">→ RagBlog</a></span>
@@ -485,11 +511,11 @@ export default function Page() {
           <div className="row row-compact">
             <div className="head">
               <span className="name"><span lang="ja">情報処理技士</span><span lang="ko">정보처리기사</span></span>
-              <span className="when">2026.04</span>
+              <span className="when">2026.12</span>
             </div>
             <p className="role">
-              <span lang="ja">筆記合格</span>
-              <span lang="ko">필기 합격</span>
+              <span lang="ja">韓国の国家技術資格</span>
+              <span lang="ko">국가기술자격</span>
             </p>
           </div>
 
@@ -519,12 +545,12 @@ export default function Page() {
 
         <section id="skills">
           <h2>Skills</h2>
-          <dl className="line"><dt>Language</dt><dd><mark className="core">Java</mark> · Python · TypeScript · Dart</dd></dl>
+          <dl className="line"><dt>Language</dt><dd><mark className="core">Java</mark> · Python · TypeScript</dd></dl>
           <dl className="line"><dt>Backend</dt><dd><mark className="core">Spring Boot</mark> · <mark className="core">JPA</mark> · FastAPI</dd></dl>
           <dl className="line"><dt>Frontend</dt><dd>React · Next.js</dd></dl>
-          <dl className="line"><dt>Mobile</dt><dd>Flutter</dd></dl>
+          <dl className="line"><dt>App</dt><dd>Electron · Swift · Flutter</dd></dl>
           <dl className="line"><dt>Database</dt><dd><mark className="core">MySQL</mark> · PostgreSQL · MongoDB · Chroma</dd></dl>
-          <dl className="line"><dt>Infra</dt><dd>Docker · Nginx (blue-green) · AWS EC2 · Lightsail · S3 · CloudWatch · GitHub Actions</dd></dl>
+          <dl className="line"><dt>Infra</dt><dd>Docker · Nginx · Caddy · AWS EC2 · Lightsail · S3 · CloudWatch · Cloudflare Workers · GitHub Actions</dd></dl>
           <dl className="line"><dt>AI</dt><dd><mark className="core">RAG</mark> · LangChain · RAGAS · Ollama</dd></dl>
         </section>
 
@@ -534,6 +560,7 @@ export default function Page() {
           <ul className="connect">
             <li><a href="mailto:dohana1205@gmail.com">dohana1205@gmail.com</a></li>
             <li><a href="https://github.com/novvvv"><span className="host">github.com/</span>novvvv</a></li>
+            <li><a href="https://doildev.com/"><span className="host">doildev.com</span></a></li>
             <li><a href="https://novlog.tistory.com/"><span className="host">novlog.tistory.com</span></a></li>
           </ul>
         </section>

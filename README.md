@@ -22,7 +22,7 @@ app/
   print.css       ⌘+P 인쇄용 (@media print)
   icon.svg        파비콘
 components/
-  TopBar.tsx      상단 바 (서명 로고 · GitHub · Tistory · 언어/테마)
+  TopBar.tsx      상단 바 (서명 로고 · GitHub · doildev · Tistory · 언어/테마)
   Logo.tsx        "doil" 서명 SVG
   Controls.tsx    日本語 / 한국어 · Light / Dark 토글 (localStorage: cv-lang, cv-theme)
   SideNav.tsx     우측 고정 섹션 내비 (IntersectionObserver 로 활성 표시)
