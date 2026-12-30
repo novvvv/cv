@@ -106,28 +106,14 @@ section { scroll-margin-top: 2rem; }
   font-size: 0.78rem;
   letter-spacing: 0.02em;
 }
-/* 항목 앞의 가로선 — 평소엔 짧고 흐리게, 현재 섹션·호버는 길고 진하게 */
+/* 평소엔 흐리게, 현재 섹션·호버는 진하게 */
 .sidenav a {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
   color: var(--faint);
   text-decoration: none;
   transition: color 0.15s ease;
 }
-.sidenav a::before {
-  content: "";
-  flex: none;
-  width: 1rem;
-  height: 1px;
-  background: currentColor;
-  opacity: 0.5;
-  transition: width 0.15s ease, opacity 0.15s ease;
-}
 .sidenav a:hover,
 .sidenav a.active { color: var(--fg); }
-.sidenav a:hover::before,
-.sidenav a.active::before { width: 2rem; opacity: 1; }
 
 /* 본문 칸 + 내비가 함께 들어갈 폭이 없으면 숨김 */
 @media (max-width: 1220px) { .sidenav { display: none; } }

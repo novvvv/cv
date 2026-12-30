@@ -292,10 +292,11 @@ export default function Page() {
             </p>
             <p className="links">
               <a className="badge badge-doc" href="https://github.com/novvvv/RagBlog" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85 0 1.71.12 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg><span lang="ja">GitHub</span><span lang="ko">GitHub</span></a>
+              <a className="badge badge-doc" href="https://doildev.com/" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" strokeWidth="2"/></svg><span lang="ja">doildev.com · 連携準備中</span><span lang="ko">doildev.com · 연동 준비 중</span></a>
             </p>
             <p className="desc">
-              <span lang="ja">運営している技術ブログの記事の中から読者が欲しい情報にすぐたどり着けるよう、ブログの内容を根拠に答える AI チャットボットの導入を企画しました。ところが既存の単純なテキスト分割をそのまま使うと、技術文書の核であるコードブロックや表の構造が途切れ、文脈が崩れてしまいました。これを解決するため、ウェブ文書の構造を保ったまま検索・回答する RAG パイプラインを自ら設計し、375 件の記事で評価しました。その結果、回答が根拠に忠実な度合い（Faithfulness）が <strong>0.747 から 0.851</strong> に上がり、<strong>1.2B の小型モデル</strong>でも GPT-4o と同等の品質を確認して、KCC 2026 の論文につながりました。<a href="#papers">→ KCC 2026 論文</a></span>
-              <span lang="ko">운영 중인 기술 블로그의 글 속에서 독자가 원하는 정보를 바로 찾을 수 있도록, 블로그 내용을 근거로 답하는 AI 챗봇 도입을 기획했습니다. 그런데 기존 단순 텍스트 분할을 그대로 쓰면 기술 문서의 핵심인 코드 블록과 표의 구조가 끊겨 문맥이 무너졌습니다. 이를 해결하기 위해 웹 문서의 구조를 보존한 채 검색하고 답하는 RAG 파이프라인을 직접 설계하고, 375개 포스트로 평가했습니다. 그 결과 답변의 근거 충실도(Faithfulness)가 <strong>0.747에서 0.851</strong>로 올랐고, <strong>1.2B 소형 모델</strong>로도 GPT-4o와 대등한 품질을 확인해 KCC 2026 논문으로 이어졌습니다. <a href="#papers">→ KCC 2026 논문</a></span>
+              <span lang="ja">運営している技術ブログの記事の中から読者が欲しい情報にすぐたどり着けるよう、ブログの内容を根拠に答える AI チャットボットの導入を企画しました。ところが既存の単純なテキスト分割をそのまま使うと、技術文書の核であるコードブロックや表の構造が途切れ、文脈が崩れてしまいました。これを解決するため、ウェブ文書の構造を保ったまま検索・回答する RAG パイプラインを自ら設計し、375 件の記事で評価しました。その結果、回答が根拠に忠実な度合い（Faithfulness）が <strong>0.747 から 0.851</strong> に上がり、<strong>1.2B の小型モデル</strong>でも GPT-4o と同等の品質を確認して、KCC 2026 の論文につながりました。現在はプロンプトインジェクション検知フィルターを加え、自作の技術ブログ doildev Tech Blog への連携を準備しています。<a href="#papers">→ KCC 2026 論文</a></span>
+              <span lang="ko">운영 중인 기술 블로그의 글 속에서 독자가 원하는 정보를 바로 찾을 수 있도록, 블로그 내용을 근거로 답하는 AI 챗봇 도입을 기획했습니다. 그런데 기존 단순 텍스트 분할을 그대로 쓰면 기술 문서의 핵심인 코드 블록과 표의 구조가 끊겨 문맥이 무너졌습니다. 이를 해결하기 위해 웹 문서의 구조를 보존한 채 검색하고 답하는 RAG 파이프라인을 직접 설계하고, 375개 포스트로 평가했습니다. 그 결과 답변의 근거 충실도(Faithfulness)가 <strong>0.747에서 0.851</strong>로 올랐고, <strong>1.2B 소형 모델</strong>로도 GPT-4o와 대등한 품질을 확인해 KCC 2026 논문으로 이어졌습니다. 지금은 프롬프트 인젝션 탐지 필터를 더해, 직접 만든 기술 블로그 doildev Tech Blog로 연동을 준비하고 있습니다. <a href="#papers">→ KCC 2026 논문</a></span>
             </p>
             <ul className="notes">
               <li lang="ja">HTML 見出し（h1–h4）基準の階層的チャンキング + コード・表ブロックの分離で、分割時の文脈断絶を防止</li>
@@ -310,41 +311,9 @@ export default function Page() {
               <dt>Eval</dt><dd>RAGAS</dd>
               <dt>Web</dt><dd>Next.js · FastAPI · MongoDB</dd>
             </dl>
-          </div>
-
-          <div className="row">
-            <div className="head">
-              <a className="name" href="https://doildev.com/">doildev Tech Blog</a>
-              <span className="when"><span className="badge badge-type"><span lang="ja">個人</span><span lang="ko">개인 프로젝트</span></span><span className="badge badge-when"><span lang="ja">2026.12 – 運用中</span><span lang="ko">2026.12 – 운영 중</span></span></span>
-            </div>
-            <p className="role">
-              <span lang="ja">エディタからデプロイまで自作した技術ブログ</span>
-              <span lang="ko">편집기부터 배포까지 직접 만든 기술 블로그</span>
-              <span className="badge">Full Stack</span>
-            </p>
-            <p className="links">
-              <a className="badge badge-doc" href="https://github.com/novvvv/rag-blog-improved" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85 0 1.71.12 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg><span lang="ja">GitHub</span><span lang="ko">GitHub</span></a>
-              <a className="badge badge-doc" href="https://doildev.com/" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" strokeWidth="2"/></svg><span lang="ja">doildev.com · 稼働中</span><span lang="ko">doildev.com · 운영 중</span></a>
-            </p>
-            <p className="desc">
-              <span lang="ja">フレームワークを使わず、PHP と SQLite で作った技術ブログです。自動で下書き保存するエディタ、画像アップロード、タグ、コメントなど、書き続けるために必要な機能を自ら設計し、AWS に Docker でデプロイして運用しています。RagBlog で作った RAG チャットボットをこのブログへ移す準備も進めています。チャットボットの前段に置くプロンプトインジェクション検知フィルターと再学習パイプラインはリポジトリに実装済みで、公開中のサービスにはまだ適用していません。</span>
-              <span lang="ko">프레임워크 없이 PHP와 SQLite로 만든 기술 블로그입니다. 자동 임시저장 편집기, 사진 업로드, 태그, 댓글처럼 꾸준히 쓰는 데 필요한 기능을 직접 설계하고, AWS에 Docker로 배포해 운영하고 있습니다. RagBlog에서 만든 RAG 챗봇을 이 블로그로 옮기는 준비도 하고 있습니다. 챗봇 앞단에 둘 프롬프트 인젝션 탐지 필터와 재학습 파이프라인은 레포에 구현해 두었고, 공개 중인 서비스에는 아직 적용하지 않았습니다.</span>
-            </p>
-            <ul className="notes">
-              <li lang="ja">本文はすべてエスケープしたうえで許可したタグだけを戻す、制限付き Markdown で XSS を防止。状態を変えるリクエストはすべて CSRF トークンを検証</li>
-              <li lang="ko">본문은 전부 이스케이프한 뒤 허용한 태그만 되살리는 제한된 마크다운으로 XSS를 막고, 상태를 바꾸는 요청은 모두 CSRF 토큰을 검증</li>
-              <li lang="ja">アップロード画像はファイルの中身で形式を確認し、サーバーで描き直して保存（GIF を除く）。偽装ファイルを弾き、EXIF の位置情報も除去</li>
-              <li lang="ko">업로드한 사진은 파일 내용으로 형식을 확인하고 서버에서 다시 그려 저장(GIF 제외). 위장 파일을 걸러 내고 EXIF 위치 정보도 제거</li>
-              <li lang="ja">キャップストーンのチームプロジェクトから始めた検知フィルターを発展させ、応答がなければ質問を遮断する fail-closed 構造と、レビュー → 再学習 → 自動ゲート → 承認 → デプロイ・ロールバックの MLOps パイプラインを実装</li>
-              <li lang="ko">캡스톤 팀 프로젝트에서 시작한 탐지 필터를 발전시켜, 필터가 응답하지 않으면 질문을 막는 fail-closed 구조와 검토 → 재학습 → 자동 관문 → 승인 → 배포·롤백의 MLOps 파이프라인 구현</li>
-            </ul>
-            <dl className="stack">
-              <dt>Blog</dt><dd>PHP 8 · SQLite · JavaScript</dd>
-              <dt>AI</dt><dd>Python · FastAPI · scikit-learn · Ollama</dd>
-              <dt>Infra</dt><dd>AWS · Docker · Caddy (FrankenPHP)</dd>
-            </dl>
+            <p className="shot-label">doildev Tech Blog</p>
             <figure className="shot">
-              <img src="assets/doildev.webp" alt="doildev.com 메인 화면" width="2160" height="1150" loading="lazy" />
+              <img src="assets/doildev.webp" alt="doildev Tech Blog 메인 화면" width="2160" height="1150" loading="lazy" />
             </figure>
           </div>
 
@@ -453,6 +422,21 @@ export default function Page() {
             <p className="desc">
               <span lang="ja">サークル初の定期大会 NimdaCon の開催とオンラインジャッジの導入で、アルゴリズム学習の基盤を整えました。運営中に経験したデータ消失事故をきっかけに、コミュニティプラットフォーム NIMDA を一から設計し直して開発しました（部員向け C++ / Java アルゴリズムメンタリングも並行）。<a href="#projects">→ NIMDA</a></span>
               <span lang="ko">최초의 정기 대회(NimdaCon) 개최와 온라인 저지를 도입해 알고리즘 학습 기반을 다졌습니다. 운영 중 겪은 데이터 소실 사고를 계기로 커뮤니티 플랫폼 NIMDA를 밑바닥부터 다시 설계하고 개발했습니다(부원 대상 C++ / Java 알고리즘 멘토링 병행). <a href="#projects">→ NIMDA</a></span>
+            </p>
+          </div>
+
+          <div className="row">
+            <div className="head">
+              <a className="name" href="https://doildev.com/">doildev Tech Blog</a>
+              <span className="when">2026 – Now</span>
+            </div>
+            <p className="role">
+              <span lang="ja">自作の技術ブログ · PHP / SQLite / Docker / AWS</span>
+              <span lang="ko">직접 만든 기술 블로그 · PHP / SQLite / Docker / AWS</span>
+            </p>
+            <p className="desc">
+              <span lang="ja">nov.Zip とは別に新しく開いた技術ブログです。エディタからデプロイまで自作し、CS の概念からトラブルシューティング、プロジェクトの経験までを自分の言葉で整理しています。<a href="#projects">→ RagBlog</a></span>
+              <span lang="ko">nov.Zip과는 별개로 새로 연 기술 블로그입니다. 편집기부터 배포까지 직접 만들었고, CS 개념부터 트러블슈팅, 프로젝트 경험까지 제 언어로 정리하고 있습니다. <a href="#projects">→ RagBlog</a></span>
             </p>
           </div>
 
