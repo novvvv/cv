@@ -384,10 +384,6 @@ export default function Page() {
               <dt>Backend</dt><dd>FastAPI · PostgreSQL · SQLAlchemy · Firebase Auth · Anthropic API</dd>
               <dt>Infra</dt><dd>AWS Lightsail · Docker · Caddy · Cloudflare Workers / R2 · GitHub Actions</dd>
             </dl>
-            <p className="shot-label">Web</p>
-            <figure className="shot">
-              <img src="assets/nyaki-web.webp" alt="Nyaki 웹 대시보드" width="2400" height="1500" loading="lazy" />
-            </figure>
             <p className="shot-label">macOS</p>
             <div className="shots-mac">
               <figure className="shot"><img src="assets/nyaki-mac-chat.png" alt="Nyaki macOS 앱 채팅 화면" width="1200" height="1125" loading="lazy" /></figure>

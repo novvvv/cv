@@ -391,7 +391,7 @@ a.name:hover { text-decoration: underline; text-decoration-color: var(--fg); }
   width: 100%;
   height: auto;
 }
-/* 스크린샷 그룹 라벨 (Web / macOS) */
+/* 스크린샷 그룹 라벨 (macOS) */
 .shot-label {
   margin: 0.9rem 0 -0.5rem;
   font-size: 0.66rem;
