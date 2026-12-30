@@ -319,7 +319,7 @@ export default function Page() {
 
           <div className="row">
             <div className="head">
-              <a className="name" href="https://nyaki.kr">Nyaki Vocabulary App</a>
+              <a className="name" href="https://nyaki.kr/app">Nyaki Vocabulary App</a>
               <span className="when"><span className="badge badge-type"><span lang="ja">個人</span><span lang="ko">개인 프로젝트</span></span><span className="badge badge-when"><span lang="ja">2026.07 – 開発中</span><span lang="ko">2026.07 – 개발 진행 중</span></span></span>
             </div>
             <p className="role">
@@ -329,7 +329,7 @@ export default function Page() {
             </p>
             <p className="links">
               <a className="badge badge-doc" href="https://github.com/novvvv/nyaki" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85 0 1.71.12 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg><span lang="ja">GitHub</span><span lang="ko">GitHub</span></a>
-              <a className="badge badge-doc" href="https://nyaki.kr" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" strokeWidth="2"/></svg><span lang="ja">nyaki.kr · 稼働中</span><span lang="ko">nyaki.kr · 운영 중</span></a>
+              <a className="badge badge-doc" href="https://nyaki.kr/app" target="_blank" rel="noopener"><svg className="doc-icon" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" strokeWidth="2"/></svg><span lang="ja">nyaki.kr/app · 稼働中</span><span lang="ko">nyaki.kr/app · 운영 중</span></a>
             </p>
             <p className="desc">
               <span lang="ja">外国語の勉強が好きで、単語アプリをいくつも使ううちに、自分専用の単語帳を作ることにしました。Flutter アプリとして始め、今は一つのサーバーを Web、スマホのホーム画面アプリ（PWA）、macOS アプリが共有する構成に作り替えています。単語は Web で整理し、画面で出会った文は macOS アプリでキャプチャすると、端末内で読み取って翻訳し、そのまま単語帳に保存できます。復習は SM-2 間隔反復で日程を決め、設定した時刻に通知します。単語の登録から復習まで、自分が毎日使うことを前提に作っている進行中のプロジェクトです。</span>
@@ -431,8 +431,8 @@ export default function Page() {
               <span className="when">2026 – Now</span>
             </div>
             <p className="role">
-              <span lang="ja">自作の技術ブログ · PHP / SQLite / Docker / AWS</span>
-              <span lang="ko">직접 만든 기술 블로그 · PHP / SQLite / Docker / AWS</span>
+              <span lang="ja">自作の技術ブログ · SQLite / Docker / AWS</span>
+              <span lang="ko">직접 만든 기술 블로그 · SQLite / Docker / AWS</span>
             </p>
             <p className="desc">
               <span lang="ja">nov.Zip とは別に新しく開いた技術ブログです。エディタからデプロイまで自作し、CS の概念からトラブルシューティング、プロジェクトの経験までを自分の言葉で整理しています。<a href="#projects">→ RagBlog</a></span>
